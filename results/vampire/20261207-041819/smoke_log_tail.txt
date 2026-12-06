@@ -1,0 +1,500 @@
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) Arc(TM) Graphics (ID=0x7d55)
+    Vendor:   Intel
+    VRAM:     9099 MB
+    Driver:   32.0.101.8424
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.11f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56376
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.009638 seconds.
+- Loaded All Assemblies, in  0.969 seconds
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.569 seconds
+Domain Reload Profiling: 1527ms
+	BeginReloadAssembly (419ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (5ms)
+	RebuildCommonClasses (90ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (116ms)
+	LoadAllAssembliesAndSetupDomain (308ms)
+		LoadAssemblies (401ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (302ms)
+			TypeCache.Refresh (299ms)
+				TypeCache.ScanAssembly (275ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (569ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (517ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (82ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (132ms)
+			ProcessInitializeOnLoadAttributes (203ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 65 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@13.0.4 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.animation@7396d8477ca9)
+    com.unity.2d.aseprite@3.0.1 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.aseprite@809e3a168ff7)
+    com.unity.2d.psdimporter@12.0.1 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.psdimporter@9abe0f7cac7e)
+    com.unity.2d.spriteshape@13.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.spriteshape@0738bab11647)
+    com.unity.2d.tilemap.extras@6.0.1 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.tilemap.extras@3dde84bf3867)
+    com.unity.2d.tooling@1.0.2 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.tooling@249995156768)
+    com.unity.collab-proxy@2.11.4 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.collab-proxy@a5329f833fa8)
+    com.unity.ide.rider@3.0.39 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.19.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.inputsystem@21a28c3a6c83)
+    com.unity.timeline@1.8.11 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.timeline@bfd27f8016ff)
+    com.unity.visualscripting@1.9.10 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.visualscripting@eb6004dcc707)
+    com.unity.2d.common@12.0.2 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.common@800085e896ad)
+    com.unity.mathematics@1.3.3 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.2 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.searcher@4.9.4 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.unity.burst@1.8.28 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.burst@07790c2d06d9)
+    com.unity.nuget.mono-cecil@1.11.6 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.sprite@d14b9d497a24)
+    com.unity.2d.tilemap@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.2d.tilemap@f011712243ad)
+    com.unity.multiplayer.center@1.0.1 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.render-pipelines.universal@e9f15c489688)
+    com.unity.test-framework@1.6.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.ugui@f17df9b1ab21)
+    com.unity.modules.accessibility@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.render-pipelines.core@84bf82d10e47)
+    com.unity.shadergraph@17.3.0 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.shadergraph@4eb612570652)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: ~\Game_QA\workspace\vampire\CoreOverclock\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.06 seconds
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: ~\Game_QA\workspace\vampire\CoreOverclock\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 83.3308ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: ~/Game_QA/workspace/vampire/CoreOverclock
+DisplayProgressbar: Compiling Scripts
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil, Version=0.11.4.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@07790c2d06d9\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Mono.Cecil, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc - - 200 - application/grpc 133.5953ms
+ExitCode: 0 Duration: 1s51ms
+[ 817/1052  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.89 seconds), 1 items updated, 1052 evaluated
+AssetDatabase: script compilation time: 2.122162s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.302 seconds
+Refreshing native plugins compatible for Editor in 6.44 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  4.000 seconds
+Domain Reload Profiling: 5291ms
+	BeginReloadAssembly (368ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (14ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (143ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (819ms)
+		LoadAssemblies (628ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (362ms)
+			TypeCache.Refresh (246ms)
+				TypeCache.ScanAssembly (233ms)
+			BuildScriptInfoCaches (96ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (4000ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3752ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (31ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (215ms)
+			ProcessInitializeOnLoadAttributes (3248ms)
+			ProcessInitializeOnLoadMethodAttributes (229ms)
+			AfterProcessingInitializeOnLoad (23ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+Asset Pipeline Refresh (id=a2f9199af56c8f04ba26bef07f585b03): Total: 9.324 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=5629 ms
+		Asset DB Callback time: managed=73 ms, native=62 ms
+		Scripting: domain reloads=1, domain reload time=1303 ms, compile time=2124 ms, other=131 ms
+		Project Asset Count: scripts=1493, non-scripts=3154
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.002ms
+	InvokePackagesCallback: 66.179ms
+	ApplyChangesToAssetFolders: 1.107ms
+	Scan: 1018.946ms
+	OnSourceAssetsModified: 0.004ms
+	CategorizeAssetsWithTransientArtifact: 95.279ms
+	ProcessAssetsWithTransientArtifactChanges: 101.181ms
+	CategorizeAssets: 78.610ms
+	ImportOutOfDateAssets: 4023.199ms (1894.662ms without children)
+		CompileScripts: 2124.302ms
+		ReloadNativeAssets: 0.037ms
+		UnloadImportedAssets: 2.467ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.901ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.828ms
+	PostProcessAllAssets: 73.195ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.003ms
+	UnloadStreamsBegin: 2.303ms
+	PersistCurrentRevisions: 0.204ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 5.606ms
+	Untracked: 3864.021ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.11 seconds
+Scanning for USB devices : 4.000ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Core Overclock
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6977 unused Assets / (5.4 MB). Loaded Objects now: 7804.
+Memory consumption went from 204.1 MB to 198.7 MB.
+Total: 11.325000 ms (FindLiveObjects: 0.602700 ms CreateObjectMapping: 0.398800 ms MarkObjects: 7.343500 ms  DeleteObjects: 2.977600 ms)
+
+Opening scene 'Assets/_Project/Scenes/Arena.unity'
+Unloading 54 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Arena.unity'
+	Deserialize:            488.876 ms
+	Integration:            290.843 ms
+	Integration of assets:  0.248 ms
+	Thread Wait Time:       -0.102 ms
+	Total Operation Time:   779.864 ms
+Unloading 2 unused Assets / (1.0 KB). Loaded Objects now: 7868.
+Memory consumption went from 192.7 MB to 192.7 MB.
+Total: 7.989700 ms (FindLiveObjects: 0.452000 ms CreateObjectMapping: 0.198600 ms MarkObjects: 7.285900 ms  DeleteObjects: 0.051600 ms)
+
+[Project] Loading completed in 16.114 seconds
+	Project init time: 				14.180 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.903 seconds
+		Asset Database init time: 		0.821 seconds
+		Global illumination init time: 	0.009 seconds
+		Assemblies load time: 			1.579 seconds
+		Unity extensions init time: 	0.047 seconds
+		Asset Database refresh time: 	9.324 seconds
+	Scene opening time: 			1.433 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796585170964,"processId":13376,"projectLoad":16.113937,"projectInit":14.1796987,"templateInit":0.0,"packageManagerInit":0.9029172,"assetDatabaseInit":0.8209175,"globalIlluminationInit":0.0088812,"assembliesLoad":1.579026,"unityExtensionsInit":0.0471581,"assetDatabaseRefresh":9.3244438,"sceneOpening":1.4331708}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796585170964,"processId":13376,"editorVersion":"6000.3.11f1 (3000ef702840)","branch":"6000.3/staging","buildType":"Release","platform":"Windows"}
+SpriteAtlasPacking completed in 0.006342 sec
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.704 seconds
+Refreshing native plugins compatible for Editor in 4.13 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.144 seconds
+Domain Reload Profiling: 2841ms
+	BeginReloadAssembly (1079ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (78ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (555ms)
+	RebuildCommonClasses (86ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (60ms)
+	LoadAllAssembliesAndSetupDomain (446ms)
+		LoadAssemblies (465ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (338ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (307ms)
+			ResolveRequiredComponents (16ms)
+	FinalizeReload (1145ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (794ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (28ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (187ms)
+			ProcessInitializeOnLoadAttributes (415ms)
+			ProcessInitializeOnLoadMethodAttributes (139ms)
+			AfterProcessingInitializeOnLoad (21ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (49ms)
+Asset Pipeline Refresh (id=fb6514ffbff51804d8848f2ceb40922b): Total: 3.119 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1312 ms
+		Asset DB Callback time: managed=40 ms, native=1 ms
+		Scripting: domain reloads=1, domain reload time=1763 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1493, non-scripts=3154
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.002ms
+	InvokePackagesCallback: 6.419ms
+	ApplyChangesToAssetFolders: 0.493ms
+	Scan: 0.001ms
+	OnSourceAssetsModified: 0.003ms
+	CategorizeAssetsWithTransientArtifact: 0.004ms
+	ProcessAssetsWithTransientArtifactChanges: 7.749ms
+	CategorizeAssets: 81.250ms
+	ImportOutOfDateAssets: 1164.252ms (1156.715ms without children)
+		CompileScripts: 1.884ms
+		CollectScriptTypesHashes: 2.824ms
+		ReloadNativeAssets: 1.205ms
+		UnloadImportedAssets: 0.104ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.044ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.474ms
+	PostProcessAllAssets: 40.008ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.567ms
+	UnloadStreamsBegin: 0.084ms
+	PersistCurrentRevisions: 0.295ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 7.615ms
+	Untracked: 1818.002ms
+
+[Steam] available=False demo=False version=0.6.0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoreOverclock.SteamService:Init () (at Assets/_Project/Scripts/Platform/SteamService.cs:75)
+CoreOverclock.SteamRunner:Awake () (at Assets/_Project/Scripts/Platform/SteamService.cs:136)
+UnityEngine.GameObject:Internal_AddComponentWithType (System.Type)
+UnityEngine.GameObject:AddComponent (System.Type)
+UnityEngine.GameObject:AddComponent<CoreOverclock.SteamRunner> ()
+CoreOverclock.GameManager:Awake () (at Assets/_Project/Scripts/Core/GameManager.cs:74)
+
+(Filename: Assets/_Project/Scripts/Platform/SteamService.cs Line: 75)
+
+[Audio] 22 SFX synthesized in 182 ms
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoreOverclock.AudioManager:Build () (at Assets/_Project/Scripts/Audio/AudioManager.cs:63)
+CoreOverclock.AudioManager:Create (UnityEngine.GameObject) (at Assets/_Project/Scripts/Audio/AudioManager.cs:46)
+CoreOverclock.GameManager:Awake () (at Assets/_Project/Scripts/Core/GameManager.cs:75)
+
+(Filename: Assets/_Project/Scripts/Audio/AudioManager.cs Line: 63)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.224 ms
+	Integration:            1259.754 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.030 ms
+	Total Operation Time:   1261.013 ms
+Asset Pipeline Refresh (id=52546c6b53065cd49b8a6213c3be2048): Total: 0.055 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Start Indexing on Editor startup
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at UnityEditor.Search.SearchDatabase+<EnumerateAll>d__80.MoveNext () [0x00106] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at System.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) [0x00045] in <80564d689e48448fa2a7101993ee7201>:0 
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <80564d689e48448fa2a7101993ee7201>:0 
+  at UnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () [0x00006] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at UnityEditor.Search.SearchInit.IndexationOnStartup () [0x0000c] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at UnityEditor.EditorApplication.Internal_CallDelayFunctions () [0x0002c] in <2e4eaf245b924ed1b8c17467295ae042>:0 
+
+Created GICache directory at ~/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.034s, timestamps: [20.652 - 20.686]
+[Audio] music rendered in background in 2947 ms
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoreOverclock.AudioManager/<>c:<Prewarm>b__30_0 () (at Assets/_Project/Scripts/Audio/AudioManager.cs:167)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/_Project/Scripts/Audio/AudioManager.cs Line: 167)
+
+[Dev] WaveEnd wave=1 time=30.0s timeLeft=0.0 kills=25 scrap=13 hpLeft=30/30 dmgTaken=0 weapons=blaster:1 chips=0 bossAlive=no fps=131
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoreOverclock.GameManager:EndWave () (at Assets/_Project/Scripts/Core/GameManager.cs:260)
+CoreOverclock.GameManager:Update () (at Assets/_Project/Scripts/Core/GameManager.cs:216)
+
+(Filename: Assets/_Project/Scripts/Core/GameManager.cs Line: 260)
+
+[Steam] (dev run, not saved) Achievement: ACH_FIRST_WAVE
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoreOverclock.SteamService:Unlock (string) (at Assets/_Project/Scripts/Platform/SteamService.cs:110)
+CoreOverclock.GameManager:Unlock (string) (at Assets/_Project/Scripts/Core/GameManager.cs:402)
+CoreOverclock.GameManager:EndWave () (at Assets/_Project/Scripts/Core/GameManager.cs:274)
+CoreOverclock.GameManager:Update () (at Assets/_Project/Scripts/Core/GameManager.cs:216)
+
+(Filename: Assets/_Project/Scripts/Platform/SteamService.cs Line: 110)
+
+TrimDiskCacheJob: Current cache size 0mb
+[Dev] WaveEnd wave=2 time=30.0s timeLeft=0.0 kills=22 scrap=45 hpLeft=30/30 dmgTaken=17 weapons=blaster:1 chips=0 bossAlive=no fps=215
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoreOverclock.GameManager:EndWave () (at Assets/_Project/Scripts/Core/GameManager.cs:260)
+CoreOverclock.GameManager:Update () (at Assets/_Project/Scripts/Core/GameManager.cs:216)
+
+(Filename: Assets/_Project/Scripts/Core/GameManager.cs Line: 260)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.820 ms
+	Integration:            294.295 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.015 ms
+	Total Operation Time:   295.134 ms
+Unloading 11 unused Assets / (100.4 KB). Loaded Objects now: 8601.
+Memory consumption went from 315.8 MB to 315.7 MB.
+Total: 16.130300 ms (FindLiveObjects: 0.547100 ms CreateObjectMapping: 0.227800 ms MarkObjects: 15.282500 ms  DeleteObjects: 0.070200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-bsh00-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-bsh00 channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Shut down.
+Cleanup mono
+abort_threads: Failed aborting id: 0000000000004984, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000982C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004984, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000982C, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3640
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796585222752,"processId":13376,"allocatedMemory":58809277,"memoryLabels":[{"Default":29313},{"Permanent":15236},{"NewDelete":68587},{"Thread":4230344},{"Manager":823069},{"VertexData":584},{"Geometry":816},{"Texture":296},{"Shader":80533},{"Material":24},{"GfxDevice":55689},{"Animation":392},{"Audio":2664},{"FreeType":8},{"FontEngine":43097784},{"Physics":2090},{"Physics2D":16},{"Serialization":656},{"Input":14984},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"MonoCode":64},{"ScriptingNativeRuntime":155060},{"BaseObject":1629024},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":3937},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":25260},{"DynamicArray":115979},{"HashMap":81315},{"Utility":2661638},{"Curl":3391},{"PoolAlloc":2248},{"AI":80},{"TypeTree":5341},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":9936},{"WebRequest":10976},{"VR":47994},{"SceneManager":504},{"Video":208},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":384},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":186},{"EditorUtility":138064},{"VersionControl":4},{"Undo":947},{"AssetDatabase":4999515},{"EditorGi":328},{"UnityConnect":29232},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2867},{"Licensing":1232},{"AssetReference":32},{"IPCStream":32}]}

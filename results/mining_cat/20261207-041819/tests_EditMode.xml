@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="36" result="Passed" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:42Z" duration="0.2856355">
+  <test-suite type="TestSuite" id="1000" name="심해탐사냥" fullname="심해탐사냥" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:42Z" duration="0.285636" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1040" name="DeepSeaCat.Tests.dll" fullname="C:/Users/bsh00/Game_QA/workspace/mining_cat/Library/ScriptAssemblies/DeepSeaCat.Tests.dll" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:42Z" duration="0.270825" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="33004" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1041" name="DeepSeaCat" fullname="DeepSeaCat" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:42Z" duration="0.270294" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1042" name="Tests" fullname="DeepSeaCat.Tests" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:42Z" duration="0.270053" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="GearRulesTests" fullname="DeepSeaCat.Tests.GearRulesTests" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.065295" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="같은_등급이면_종류가_달라도_합칠_수_있다" fullname="DeepSeaCat.Tests.GearRulesTests.같은_등급이면_종류가_달라도_합칠_수_있다" methodname="같은_등급이면_종류가_달라도_합칠_수_있다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1702878214" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.017159" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="다른_종류로_같은_등급을_만들면_새_칸이지만_첫_등급은_아니다" fullname="DeepSeaCat.Tests.GearRulesTests.다른_종류로_같은_등급을_만들면_새_칸이지만_첫_등급은_아니다" methodname="다른_종류로_같은_등급을_만들면_새_칸이지만_첫_등급은_아니다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1736683713" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.008172" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="도감_보상은_깊이_내려갈수록_커진다" fullname="DeepSeaCat.Tests.GearRulesTests.도감_보상은_깊이_내려갈수록_커진다" methodname="도감_보상은_깊이_내려갈수록_커진다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1132213842" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.004928" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="도감_새_칸은_한_번만_결정을_준다" fullname="DeepSeaCat.Tests.GearRulesTests.도감_새_칸은_한_번만_결정을_준다" methodname="도감_새_칸은_한_번만_결정을_준다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1067933179" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000361" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="도감은_종류_3_곱하기_등급_7_칸이다" fullname="DeepSeaCat.Tests.GearRulesTests.도감은_종류_3_곱하기_등급_7_칸이다" methodname="도감은_종류_3_곱하기_등급_7_칸이다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="468412485" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000273" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="등급이_다르면_합칠_수_없다" fullname="DeepSeaCat.Tests.GearRulesTests.등급이_다르면_합칠_수_없다" methodname="등급이_다르면_합칠_수_없다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="208939460" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000191" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="자기_자신이나_빈_값과는_합칠_수_없다" fullname="DeepSeaCat.Tests.GearRulesTests.자기_자신이나_빈_값과는_합칠_수_없다" methodname="자기_자신이나_빈_값과는_합칠_수_없다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="2052844315" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000192" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="자동_합성은_같은_종류끼리만_짝짓는다" fullname="DeepSeaCat.Tests.GearRulesTests.자동_합성은_같은_종류끼리만_짝짓는다" methodname="자동_합성은_같은_종류끼리만_짝짓는다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1274632892" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.003175" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="자동_합성은_낮은_등급부터_하고_장착한_무기를_키운다" fullname="DeepSeaCat.Tests.GearRulesTests.자동_합성은_낮은_등급부터_하고_장착한_무기를_키운다" methodname="자동_합성은_낮은_등급부터_하고_장착한_무기를_키운다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="78287111" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000555" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="자동_합성을_끝까지_돌리면_같은_종류_같은_등급_쌍이_남지_않는다" fullname="DeepSeaCat.Tests.GearRulesTests.자동_합성을_끝까지_돌리면_같은_종류_같은_등급_쌍이_남지_않는다" methodname="자동_합성을_끝까지_돌리면_같은_종류_같은_등급_쌍이_남지_않는다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1531187725" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.001152" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="장착한_재료를_합치면_그_칸이_빈다" fullname="DeepSeaCat.Tests.GearRulesTests.장착한_재료를_합치면_그_칸이_빈다" methodname="장착한_재료를_합치면_그_칸이_빈다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="800967693" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.003742" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="최고_등급_SSS끼리는_합칠_수_없다" fullname="DeepSeaCat.Tests.GearRulesTests.최고_등급_SSS끼리는_합칠_수_없다" methodname="최고_등급_SSS끼리는_합칠_수_없다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1442337546" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000295" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="합성하면_대상이_한_등급_오르고_재료는_사라진다" fullname="DeepSeaCat.Tests.GearRulesTests.합성하면_대상이_한_등급_오르고_재료는_사라진다" methodname="합성하면_대상이_한_등급_오르고_재료는_사라진다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1790995784" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.001236" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="합칠_수_없는_쌍은_아무것도_바꾸지_않는다" fullname="DeepSeaCat.Tests.GearRulesTests.합칠_수_없는_쌍은_아무것도_바꾸지_않는다" methodname="합칠_수_없는_쌍은_아무것도_바꾸지_않는다" classname="DeepSeaCat.Tests.GearRulesTests" runstate="Runnable" seed="1688337745" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000387" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1016" name="PrestigeAndSaveTests" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:42Z" duration="0.031039" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1026" name="강화_비용과_상자_가격은_레벨마다_오른다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.강화_비용과_상자_가격은_레벨마다_오른다" methodname="강화_비용과_상자_가격은_레벨마다_오른다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="1563027402" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.002284" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="결정은_300m부터_나오고_깊을수록_늘어난다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.결정은_300m부터_나오고_깊을수록_늘어난다" methodname="결정은_300m부터_나오고_깊을수록_늘어난다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="735540588" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.001317" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="깊은_곳의_결정은_층마다_곱으로_늘어_영구_강화_가격을_따라간다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.깊은_곳의_결정은_층마다_곱으로_늘어_영구_강화_가격을_따라간다" methodname="깊은_곳의_결정은_층마다_곱으로_늘어_영구_강화_가격을_따라간다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="1695889589" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000572" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="깊이_300m_전에는_귀환할_수_없고_아무것도_바뀌지_않는다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.깊이_300m_전에는_귀환할_수_없고_아무것도_바뀌지_않는다" methodname="깊이_300m_전에는_귀환할_수_없고_아무것도_바뀌지_않는다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="397766666" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000694" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="등급이_오르면_무기가_1_5배_강해진다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.등급이_오르면_무기가_1_5배_강해진다" methodname="등급이_오르면_무기가_1_5배_강해진다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="1739283854" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000561" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1030" name="무기가_없던_예전_저장_파일도_열린다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.무기가_없던_예전_저장_파일도_열린다" methodname="무기가_없던_예전_저장_파일도_열린다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="888430315" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.001909" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1031" name="불러온_무기보다_새_번호가_뒤에_온다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.불러온_무기보다_새_번호가_뒤에_온다" methodname="불러온_무기보다_새_번호가_뒤에_온다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="886990081" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:41Z" duration="0.000352" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1028" name="상자_등급은_D_C_B_보스_상자는_깊을수록_좋다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.상자_등급은_D_C_B_보스_상자는_깊을수록_좋다" methodname="상자_등급은_D_C_B_보스_상자는_깊을수록_좋다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="1063733432" result="Passed" start-time="2026-12-06 19:20:41Z" end-time="2026-12-06 19:20:42Z" duration="0.014454" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="영구_강화는_레벨마다_곱으로_쌓인다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.영구_강화는_레벨마다_곱으로_쌓인다" methodname="영구_강화는_레벨마다_곱으로_쌓인다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="1901192976" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.000614" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1025" name="작은_결정_보상은_처음엔_1개_깊어지면_커진다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.작은_결정_보상은_처음엔_1개_깊어지면_커진다" methodname="작은_결정_보상은_처음엔_1개_깊어지면_커진다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="944219710" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.001326" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1029" name="저장하고_불러오면_그대로다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.저장하고_불러오면_그대로다" methodname="저장하고_불러오면_그대로다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="605006501" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.001172" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="첫_귀환_보너스는_한_번만" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.첫_귀환_보너스는_한_번만" methodname="첫_귀환_보너스는_한_번만" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="322554384" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.000237" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="환생하면_결정을_받고_횟수가_오른다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.환생하면_결정을_받고_횟수가_오른다" methodname="환생하면_결정을_받고_횟수가_오른다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="855237166" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.000646" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="환생하면_진행_재화_업그레이드_무기가_초기화된다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.환생하면_진행_재화_업그레이드_무기가_초기화된다" methodname="환생하면_진행_재화_업그레이드_무기가_초기화된다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="534001984" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.001381" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1018" name="환생해도_영구_강화와_도감은_남는다" fullname="DeepSeaCat.Tests.PrestigeAndSaveTests.환생해도_영구_강화와_도감은_남는다" methodname="환생해도_영구_강화와_도감은_남는다" classname="DeepSeaCat.Tests.PrestigeAndSaveTests" runstate="Runnable" seed="875663793" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.000359" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1032" name="SaveSystemTests" fullname="DeepSeaCat.Tests.SaveSystemTests" classname="DeepSeaCat.Tests.SaveSystemTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.171871" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1035" name="교체_도중_꺼져_본_파일이_없으면_임시_파일에서_되살린다" fullname="DeepSeaCat.Tests.SaveSystemTests.교체_도중_꺼져_본_파일이_없으면_임시_파일에서_되살린다" methodname="교체_도중_꺼져_본_파일이_없으면_임시_파일에서_되살린다" classname="DeepSeaCat.Tests.SaveSystemTests" runstate="Runnable" seed="133995687" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.048702" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[Save] save.json을 읽지 못해 tmp에서 되살렸어요
+]]></output>
+            </test-case>
+            <test-case id="1034" name="다시_저장하면_직전_저장이_백업으로_남는다" fullname="DeepSeaCat.Tests.SaveSystemTests.다시_저장하면_직전_저장이_백업으로_남는다" methodname="다시_저장하면_직전_저장이_백업으로_남는다" classname="DeepSeaCat.Tests.SaveSystemTests" runstate="Runnable" seed="1032701328" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.016015" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1038" name="되살릴_것이_없으면_새_게임이지만_깨진_파일은_남는다" fullname="DeepSeaCat.Tests.SaveSystemTests.되살릴_것이_없으면_새_게임이지만_깨진_파일은_남는다" methodname="되살릴_것이_없으면_새_게임이지만_깨진_파일은_남는다" classname="DeepSeaCat.Tests.SaveSystemTests" runstate="Runnable" seed="1205580165" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.019128" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[Save] save.json 읽기 실패: JSON parse error: Invalid value.
+]]></output>
+            </test-case>
+            <test-case id="1036" name="본_파일이_깨지면_백업에서_되살리고_깨진_파일은_따로_보관한다" fullname="DeepSeaCat.Tests.SaveSystemTests.본_파일이_깨지면_백업에서_되살리고_깨진_파일은_따로_보관한다" methodname="본_파일이_깨지면_백업에서_되살리고_깨진_파일은_따로_보관한다" classname="DeepSeaCat.Tests.SaveSystemTests" runstate="Runnable" seed="1971318" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.039939" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[Save] save.json 읽기 실패: JSON parse error: Missing a closing quotation mark in string.
+[Save] save.json을 읽지 못해 bak에서 되살렸어요
+]]></output>
+            </test-case>
+            <test-case id="1037" name="빈_파일도_깨진_것으로_보고_백업을_쓴다" fullname="DeepSeaCat.Tests.SaveSystemTests.빈_파일도_깨진_것으로_보고_백업을_쓴다" methodname="빈_파일도_깨진_것으로_보고_백업을_쓴다" classname="DeepSeaCat.Tests.SaveSystemTests" runstate="Runnable" seed="1981077622" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.027893" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[Save] save.json을 읽지 못해 bak에서 되살렸어요
+]]></output>
+            </test-case>
+            <test-case id="1039" name="저장_파일이_없으면_새_게임으로_시작한다" fullname="DeepSeaCat.Tests.SaveSystemTests.저장_파일이_없으면_새_게임으로_시작한다" methodname="저장_파일이_없으면_새_게임으로_시작한다" classname="DeepSeaCat.Tests.SaveSystemTests" runstate="Runnable" seed="228076149" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.002702" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1033" name="저장한_것을_그대로_불러온다" fullname="DeepSeaCat.Tests.SaveSystemTests.저장한_것을_그대로_불러온다" methodname="저장한_것을_그대로_불러온다" classname="DeepSeaCat.Tests.SaveSystemTests" runstate="Runnable" seed="1582546249" result="Passed" start-time="2026-12-06 19:20:42Z" end-time="2026-12-06 19:20:42Z" duration="0.014290" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:\Users\bsh00\Game_QA\workspace\_qa_out\mining_cat\tests_EditMode.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

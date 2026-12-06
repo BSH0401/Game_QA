@@ -1,0 +1,500 @@
+    com.unity.test-framework.performance@3.2.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.xr)
+    com.unity.multiplayer.center@1.0.1 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.render-pipelines.universal@e9f15c489688)
+    com.unity.test-framework@1.6.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.ugui@f17df9b1ab21)
+    com.unity.ext.nunit@2.0.5 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.render-pipelines.core@84bf82d10e47)
+    com.unity.shadergraph@17.3.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.shadergraph@4eb612570652)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+    com.unity.modules.subsystems@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: ~\Game_QA\workspace\racing\Library\PackageCache\com.unity.modules.hierarchycore)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.05 seconds
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: ~\Game_QA\workspace\racing\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 98.7686ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: ~/Game_QA/workspace/racing
+DisplayProgressbar: Compiling Scripts
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil, Version=0.11.6.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@2f3d916873ea\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Mono.Cecil, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc - - 200 - application/grpc 173.8289ms
+ExitCode: 0 Duration: 1s360ms
+[732/937    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (1.15 seconds), 1 items updated, 937 evaluated
+AssetDatabase: script compilation time: 2.496811s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.508 seconds
+Refreshing native plugins compatible for Editor in 4.54 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  4.065 seconds
+Domain Reload Profiling: 5562ms
+	BeginReloadAssembly (380ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (17ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (149ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (1009ms)
+		LoadAssemblies (763ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (408ms)
+			TypeCache.Refresh (292ms)
+				TypeCache.ScanAssembly (277ms)
+			BuildScriptInfoCaches (97ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (4066ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3662ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (38ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (228ms)
+			ProcessInitializeOnLoadAttributes (3221ms)
+			ProcessInitializeOnLoadMethodAttributes (150ms)
+			AfterProcessingInitializeOnLoad (19ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Asset Pipeline Refresh (id=a7dd3c2ba31cff74e9fbeef7819bc831): Total: 9.494 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=5245 ms
+		Asset DB Callback time: managed=78 ms, native=52 ms
+		Scripting: domain reloads=1, domain reload time=1509 ms, compile time=2499 ms, other=108 ms
+		Project Asset Count: scripts=1340, non-scripts=3164
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.002ms
+	InvokePackagesCallback: 58.411ms
+	ApplyChangesToAssetFolders: 1.103ms
+	Scan: 577.121ms
+	OnSourceAssetsModified: 0.004ms
+	CategorizeAssetsWithTransientArtifact: 89.175ms
+	ProcessAssetsWithTransientArtifactChanges: 131.688ms
+	CategorizeAssets: 76.626ms
+	ImportOutOfDateAssets: 4086.904ms (1584.645ms without children)
+		CompileScripts: 2498.984ms
+		ReloadNativeAssets: 0.045ms
+		UnloadImportedAssets: 1.416ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.912ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.901ms
+	PostProcessAllAssets: 78.766ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.003ms
+	UnloadStreamsBegin: 3.547ms
+	PersistCurrentRevisions: 0.204ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 3.533ms
+	Untracked: 4390.469ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.12 seconds
+Scanning for USB devices : 5.823ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Racing
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6546 unused Assets / (5.1 MB). Loaded Objects now: 7384.
+Memory consumption went from 204.6 MB to 199.6 MB.
+Total: 10.827500 ms (FindLiveObjects: 0.573500 ms CreateObjectMapping: 0.411500 ms MarkObjects: 7.125800 ms  DeleteObjects: 2.715300 ms)
+
+Opening scene 'Assets/_Project/Scenes/Race.unity'
+Unloading 52 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Race.unity'
+	Deserialize:            652.076 ms
+	Integration:            12612.311 ms
+	Integration of assets:  71.701 ms
+	Thread Wait Time:       0.068 ms
+	Total Operation Time:   13336.156 ms
+Unloading 4 unused Assets / (43.7 KB). Loaded Objects now: 51144.
+Memory consumption went from 415.2 MB to 415.2 MB.
+Total: 17.454300 ms (FindLiveObjects: 4.630500 ms CreateObjectMapping: 0.871800 ms MarkObjects: 11.745600 ms  DeleteObjects: 0.204300 ms)
+
+[Project] Loading completed in 29.278 seconds
+	Project init time: 				14.620 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.850 seconds
+		Asset Database init time: 		0.858 seconds
+		Global illumination init time: 	0.009 seconds
+		Assemblies load time: 			1.365 seconds
+		Unity extensions init time: 	0.079 seconds
+		Asset Database refresh time: 	9.495 seconds
+	Scene opening time: 			14.067 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796585299708,"processId":39220,"projectLoad":29.2784419,"projectInit":14.6195031,"templateInit":0.0,"packageManagerInit":0.8502959,"assetDatabaseInit":0.8580692,"globalIlluminationInit":0.0088887,"assembliesLoad":1.3650947,"unityExtensionsInit":0.0789654,"assetDatabaseRefresh":9.4945472,"sceneOpening":14.0668714}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796585299709,"processId":39220,"editorVersion":"6000.3.11f1 (3000ef702840)","branch":"6000.3/staging","buildType":"Release","platform":"Windows"}
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+- Loaded All Assemblies, in  1.686 seconds
+Refreshing native plugins compatible for Editor in 4.39 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  5.536 seconds
+Domain Reload Profiling: 7215ms
+	BeginReloadAssembly (1223ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (306ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (1ms)
+		CreateAndSetChildDomain (556ms)
+	RebuildCommonClasses (50ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (44ms)
+	LoadAllAssembliesAndSetupDomain (344ms)
+		LoadAssemblies (361ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (224ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (198ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (5537ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1272ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (50ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (306ms)
+			ProcessInitializeOnLoadAttributes (689ms)
+			ProcessInitializeOnLoadMethodAttributes (191ms)
+			AfterProcessingInitializeOnLoad (30ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (3929ms)
+Asset Pipeline Refresh (id=e88ba3eba9e5c26469559e4c74383a52): Total: 7.573 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=5700 ms
+		Asset DB Callback time: managed=36 ms, native=4 ms
+		Scripting: domain reloads=1, domain reload time=1829 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1340, non-scripts=3164
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.002ms
+	InvokePackagesCallback: 11.557ms
+	ApplyChangesToAssetFolders: 0.566ms
+	Scan: 0.001ms
+	OnSourceAssetsModified: 0.003ms
+	CategorizeAssetsWithTransientArtifact: 0.006ms
+	ProcessAssetsWithTransientArtifactChanges: 4.931ms
+	CategorizeAssets: 74.865ms
+	ImportOutOfDateAssets: 5553.911ms (5543.176ms without children)
+		CompileScripts: 2.322ms
+		CollectScriptTypesHashes: 5.570ms
+		ReloadNativeAssets: 1.535ms
+		UnloadImportedAssets: 0.105ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.763ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.440ms
+	PostProcessAllAssets: 36.648ms
+	GatherAllCurrentPrimaryArtifactRevisions: 1.109ms
+	UnloadStreamsBegin: 4.716ms
+	PersistCurrentRevisions: 0.190ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 7.859ms
+	Untracked: 1884.107ms
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+[Racing] forest trees: 24275
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Racing.TrackBuilder:BuildForest (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.World.cs:511)
+Racing.TrackBuilder:BuildWorld (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.World.cs:42)
+Racing.TrackBuilder:Build () (at Assets/_Project/Scripts/TrackBuilder.cs:54)
+Racing.TrackBuilder:OnEnable () (at Assets/_Project/Scripts/TrackBuilder.cs:39)
+
+(Filename: Assets/_Project/Scripts/TrackBuilder.World.cs Line: 511)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            876.595 ms
+	Integration:            2275.039 ms
+	Integration of assets:  1201.569 ms
+	Thread Wait Time:       -0.357 ms
+	Total Operation Time:   4352.846 ms
+Asset Pipeline Refresh (id=93675d4f9f8536e4f8af6a741029cb05): Total: 0.086 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Start Indexing on Editor startup
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at UnityEditor.Search.SearchDatabase+<EnumerateAll>d__80.MoveNext () [0x00106] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at System.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) [0x00045] in <80564d689e48448fa2a7101993ee7201>:0 
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <80564d689e48448fa2a7101993ee7201>:0 
+  at UnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () [0x00006] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at UnityEditor.Search.SearchInit.IndexationOnStartup () [0x0000c] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at UnityEditor.EditorApplication.Internal_CallDelayFunctions () [0x0002c] in <2e4eaf245b924ed1b8c17467295ae042>:0 
+
+Created GICache directory at ~/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.043s, timestamps: [42.866 - 42.908]
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.19 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.18 seconds
+TrimDiskCacheJob: Current cache size 0mb
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            34.086 ms
+	Integration:            1740.852 ms
+	Integration of assets:  0.043 ms
+	Thread Wait Time:       -0.013 ms
+	Total Operation Time:   1774.968 ms
+Unloading 24 unused Assets / (23.4 KB). Loaded Objects now: 52739.
+Memory consumption went from 1.37 GB to 1.37 GB.
+Total: 28.319700 ms (FindLiveObjects: 5.021200 ms CreateObjectMapping: 0.710500 ms MarkObjects: 22.394500 ms  DeleteObjects: 0.191200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+Start importing Assets/_Project/Materials/NitroFlame.mat using Guid(ffbb9932e690423448a4b29e594d20d0) (NativeFormatImporter) -> (artifact id: '829ee91d1b67f2f891e2cb829b225774') in 0.0170338 seconds
+Refreshing native plugins compatible for Editor in 3.13 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fd032c03892cfec4eb416569ec3f5761): Total: 0.218 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+GameQA.GameQARunner:Finish () (at Assets/__GameQA/Editor/GameQARunner.cs:256)
+GameQA.GameQARunner:StartScene () (at Assets/__GameQA/Editor/GameQARunner.cs:118)
+GameQA.GameQARunner:Next () (at Assets/__GameQA/Editor/GameQARunner.cs:238)
+GameQA.GameQARunner:Tick () (at Assets/__GameQA/Editor/GameQARunner.cs:206)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+GameQA.GameQARunner:Finish () (at Assets/__GameQA/Editor/GameQARunner.cs:256)
+GameQA.GameQARunner:StartScene () (at Assets/__GameQA/Editor/GameQARunner.cs:118)
+GameQA.GameQARunner:Next () (at Assets/__GameQA/Editor/GameQARunner.cs:238)
+GameQA.GameQARunner:Tick () (at Assets/__GameQA/Editor/GameQARunner.cs:206)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+GameQA.GameQARunner:Finish () (at Assets/__GameQA/Editor/GameQARunner.cs:256)
+GameQA.GameQARunner:StartScene () (at Assets/__GameQA/Editor/GameQARunner.cs:118)
+GameQA.GameQARunner:Next () (at Assets/__GameQA/Editor/GameQARunner.cs:238)
+GameQA.GameQARunner:Tick () (at Assets/__GameQA/Editor/GameQARunner.cs:206)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+GameQA.GameQARunner:Finish () (at Assets/__GameQA/Editor/GameQARunner.cs:256)
+GameQA.GameQARunner:StartScene () (at Assets/__GameQA/Editor/GameQARunner.cs:118)
+GameQA.GameQARunner:Next () (at Assets/__GameQA/Editor/GameQARunner.cs:238)
+GameQA.GameQARunner:Tick () (at Assets/__GameQA/Editor/GameQARunner.cs:206)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-bsh00-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-bsh00 channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Shut down.
+Cleanup mono
+abort_threads: Failed aborting id: 000000000000269C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000008324, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000269C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000008324, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3652
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796585379402,"processId":39220,"allocatedMemory":58713920,"memoryLabels":[{"Default":29313},{"Permanent":15236},{"NewDelete":69027},{"Thread":4230384},{"Manager":824381},{"VertexData":3512},{"Geometry":816},{"Texture":296},{"Shader":80533},{"Material":24},{"GfxDevice":57129},{"Animation":392},{"Audio":2664},{"FreeType":8},{"FontEngine":43097784},{"Physics":2090},{"Physics2D":16},{"Serialization":656},{"Input":14984},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"MonoCode":64},{"ScriptingNativeRuntime":155060},{"BaseObject":1620208},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":3933},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":14287},{"DynamicArray":124681},{"HashMap":78057},{"Utility":2661638},{"Curl":3391},{"PoolAlloc":2392},{"AI":80},{"TypeTree":5341},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":6912},{"WebRequest":10120},{"VR":47994},{"SceneManager":504},{"Video":208},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":384},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":141},{"EditorUtility":210157},{"VersionControl":4},{"Undo":947},{"AssetDatabase":4844035},{"EditorGi":328},{"UnityConnect":29232},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2867},{"Licensing":1232},{"AssetReference":32},{"IPCStream":32}]}

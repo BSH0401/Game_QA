@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "20261207-041819",
+  "game": "mining_cat",
+  "game_name": "심해탐사냥 (Mining_Cat)",
+  "engine": {
+    "type": "unity",
+    "version": "6000.3.13f1",
+    "editor_used": "6000.3.13f1"
+  },
+  "started": "2026-12-07T04:20:10+09:00",
+  "finished": "2026-12-07T04:21:49+09:00",
+  "duration_s": 99,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "92f1ebea7eea2906395609938d60901c3ef5acb9",
+    "short": "92f1ebe",
+    "message": "플레이 영상용 개발 옵션 추가 (-capfps, -researchreturn)",
+    "date": "2026-12-02T19:51:10+09:00",
+    "author": "BSH0401",
+    "branch": "main",
+    "dirty": false
+  },
+  "status": "warn",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "pass",
+      "summary": "빌드 씬 1개, 이상 없음",
+      "details": [
+        "빌드 씬: Assets/_Project/Scenes/Main.unity"
+      ],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "pass",
+      "summary": "에셋 75개 · .meta 없음 0 · 짝 없는 .meta 0 · GUID 중복 0",
+      "details": [],
+      "duration_s": 0.6
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "warn",
+      "summary": "스크립트 26개 · 4,943줄 · TODO 0 · 빈 catch 1 · 구식 API 0",
+      "details": [
+        "Assets/_Project/Tests/Editor/SaveSystemTests.cs:24  빈 catch 블록 (예외를 조용히 삼킴)"
+      ],
+      "duration_s": 0.3
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 13.9MB",
+      "details": [],
+      "duration_s": 0.1
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "pass",
+      "summary": "오류 0 · 경고 0개 · 21초",
+      "details": [],
+      "duration_s": 20.9
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "pass",
+      "summary": "36개 중 통과 36 · 실패 0 · 건너뜀 0",
+      "details": [],
+      "duration_s": 14.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "pass",
+      "summary": "씬 1개 × 45초 플레이 · 오류 0 · 경고 0",
+      "details": [
+        "Main: 45초 · 2620프레임 · 평균 58fps · 최악 93ms · 메모리 230.6MB · 오류 0 · 경고 0"
+      ],
+      "duration_s": 62.6
+    }
+  ],
+  "metrics": {
+    "assets": 75,
+    "cs_files": 26,
+    "loc": 4943,
+    "todos": 0,
+    "repo_bytes": 14572960,
+    "compile_s": 21,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "tests_total": 36,
+    "tests_failed": 0,
+    "memory_bytes": 241829229,
+    "worst_frame_ms": 93,
+    "fps_avg": 58.2,
+    "smoke_errors": 0,
+    "smoke_warnings": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": [],
+  "screenshots": [
+    "shots/scene1_1.png",
+    "shots/scene1_2.png",
+    "shots/scene1_3.png"
+  ],
+  "files": [
+    "tests_EditMode.xml",
+    "smoke_log_tail.txt",
+    "smoke_events.jsonl"
+  ],
+  "notes": [],
+  "check_counts": {
+    "pass": 6,
+    "warn": 1,
+    "fail": 0,
+    "skip": 0,
+    "error": 0
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "20261207-041819",
+  "game": "fishing",
+  "game_name": "물고기 인크리멘탈",
+  "engine": {
+    "type": "unity",
+    "version": "6000.3.11f1",
+    "editor_used": "6000.3.11f1"
+  },
+  "started": "2026-12-07T04:21:49+09:00",
+  "finished": "2026-12-07T04:25:14+09:00",
+  "duration_s": 205,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "66fb52fe7ce0d5104ef86fb35057fb538056a390",
+    "short": "66fb52f",
+    "message": "시작 지점 고정(항상 중앙) + 시작 직후 포식자 스폰 방지",
+    "date": "2026-11-30T23:07:56+09:00",
+    "author": "BSH0401",
+    "branch": "master",
+    "dirty": false
+  },
+  "status": "warn",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "warn",
+      "summary": "빌드 씬 3개, 문제 1건",
+      "details": [
+        "Unity 비정상 종료 복구 씬(Assets/_Recovery)이 커밋되어 있음: Assets/_Recovery/0 (1).unity, Assets/_Recovery/0 (1).unity.meta, Assets/_Recovery/0.unity",
+        "빌드 씬: Assets/_Project/Scenes/Title.unity",
+        "빌드 씬: Assets/_Project/Scenes/MainMenu.unity",
+        "빌드 씬: Assets/_Project/Scenes/Gameplay.unity"
+      ],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "pass",
+      "summary": "에셋 291개 · .meta 없음 0 · 짝 없는 .meta 0 · GUID 중복 0",
+      "details": [],
+      "duration_s": 2.4
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "pass",
+      "summary": "스크립트 81개 · 14,057줄 · TODO 0 · 빈 catch 0 · 구식 API 0",
+      "details": [],
+      "duration_s": 1.4
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 47.9MB",
+      "details": [],
+      "duration_s": 0.2
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "pass",
+      "summary": "오류 0 · 경고 0개 · 33초",
+      "details": [],
+      "duration_s": 33.3
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "skip",
+      "summary": "테스트 어셈블리가 없습니다 (Tests 폴더 + .asmdef 를 만들면 자동으로 실행됩니다)",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "pass",
+      "summary": "씬 3개 × 45초 플레이 · 오류 0 · 경고 0",
+      "details": [
+        "Title: 45초 · 16051프레임 · 평균 357fps · 최악 81ms · 메모리 329.1MB · 오류 0 · 경고 0",
+        "MainMenu: 45초 · 10346프레임 · 평균 230fps · 최악 1445ms · 메모리 366.7MB · 오류 0 · 경고 0",
+        "Gameplay: 45초 · 7356프레임 · 평균 163fps · 최악 945ms · 메모리 365.1MB · 오류 0 · 경고 0"
+      ],
+      "duration_s": 166.4
+    }
+  ],
+  "metrics": {
+    "assets": 291,
+    "cs_files": 81,
+    "loc": 14057,
+    "todos": 0,
+    "repo_bytes": 50193023,
+    "compile_s": 33,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "memory_bytes": 384530919,
+    "worst_frame_ms": 1445,
+    "fps_avg": 250.0,
+    "smoke_errors": 0,
+    "smoke_warnings": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": [],
+  "screenshots": [
+    "shots/scene1_1.png",
+    "shots/scene1_2.png",
+    "shots/scene1_3.png",
+    "shots/scene2_1.png",
+    "shots/scene2_2.png",
+    "shots/scene2_3.png",
+    "shots/scene3_1.png",
+    "shots/scene3_2.png",
+    "shots/scene3_3.png"
+  ],
+  "files": [
+    "smoke_log_tail.txt",
+    "smoke_events.jsonl"
+  ],
+  "notes": [],
+  "check_counts": {
+    "pass": 5,
+    "warn": 1,
+    "fail": 0,
+    "skip": 1,
+    "error": 0
+  }
+}

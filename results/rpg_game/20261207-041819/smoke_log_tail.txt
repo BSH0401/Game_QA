@@ -1,0 +1,500 @@
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] === 2회차: 선택지 홀수 편지는 마지막, 짝수 편지는 첫 번째 ===
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:82)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(시작): 대상 40개, 아직 못 가는 곳: 세린, 테오, 선착장 우편 상자, 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레, 우표@(-38.50, 30.50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:101)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 1. 「밀가루가 묻은 편지」 → 숲 끝 오두막의 오웬  (밤 1, 반딧불이 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(flour_letter): 대상 40개, 아직 못 가는 곳: 세린, 테오, 선착장 우편 상자, 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레, 우표@(-38.50, 30.50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    이동 약 60칸(걸어서 약 12초), 대사 15줄
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:161)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 2. 「오웬의 답장」 → 빵집 주인 미라  (밤 2, 반딧불이 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(owen_reply): 대상 42개, 아직 못 가는 곳: 세린, 테오, 선착장 우편 상자, 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레, 우표@(-38.50, 30.50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(owen_reply 배달 전): 대상 41개, 아직 못 가는 곳: 세린, 테오, 선착장 우편 상자, 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레, 우표@(-38.50, 30.50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    이동 약 128칸(걸어서 약 26초), 대사 17줄
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:161)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 3. 「우체국장님께」 → 북쪽 폐역 승강장의 옛 우체국장 도라  (밤 3, 보름달 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(postmaster_letter): 대상 43개, 아직 못 가는 곳: 세린, 테오, 선착장 우편 상자, 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레, 우표@(-38.50, 30.50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    이동 약 114칸(걸어서 약 23초), 대사 18줄
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:161)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 4. 「주소 없는 편지」 → 숲 끝의 낡은 우체통  (밤 4, 보름달 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(noah_letter): 대상 42개, 아직 못 가는 곳: 세린, 테오, 선착장 우편 상자, 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레, 우표@(-38.50, 30.50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(noah_letter 배달 전): 대상 42개, 아직 못 가는 곳: 세린, 테오, 선착장 우편 상자, 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레, 우표@(-38.50, 30.50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    이동 약 134칸(걸어서 약 27초), 대사 12줄
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:161)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 5. 「등대로 가는 편지」 → 서쪽 곶 등대의 등대지기 세린  (밤 5, 맑은 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(lighthouse_letter): 대상 41개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(lighthouse_letter 배달 전): 대상 41개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    이동 약 123칸(걸어서 약 25초), 대사 14줄
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:161)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 6. 「등대지기의 부탁」 → 서쪽 해안의 유리병 줍는 사람 테오  (밤 6, 맑은 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(serin_request): 대상 42개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(serin_request 배달 전): 대상 42개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    이동 약 139칸(걸어서 약 28초), 대사 18줄
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:161)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 7. 「삼 년 늦은 폭풍 경보」 → 등대지기 세린 (오늘 밤은 등대에)  (밤 7, 맑은 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(storm_warning): 대상 43개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(storm_warning 배달 전): 대상 42개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    이동 약 170칸(걸어서 약 34초), 대사 17줄
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:161)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 8. 「번진 받는 사람」 → 빵집 주인 미라  (밤 8, 맑은 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(owen_old_letter): 대상 44개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(owen_old_letter 배달 전): 대상 43개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    이동 약 347칸(걸어서 약 69초), 대사 20줄
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:161)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest] 9. 「첫 반죽과 함께 온 편지」 → 숲 끝 오두막의 오웬  (밤 9, 안개 낀 밤)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:122)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+[playtest]    도달 검사(mira_bread_letter): 대상 43개, 아직 못 가는 곳: 바우, 고개 마을 장작 창고, 망원경, 유나, 갱도 우편 창고, 녹슨 철길 손수레
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MoonlightPost.Playtest:Log (string) (at Assets/Scripts/Dev/Playtest.cs:1171)
+MoonlightPost.Playtest:CheckReach (string) (at Assets/Scripts/Dev/Playtest.cs:1069)
+MoonlightPost.Playtest/<RunRoute>d__11:MoveNext () (at Assets/Scripts/Dev/Playtest.cs:123)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Scripts/Dev/Playtest.cs Line: 1171)
+
+Unloading 53 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.493 ms
+	Integration:            8.791 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.032 ms
+	Total Operation Time:   9.322 ms
+Unloading 26 unused Assets / (1.4 MB). Loaded Objects now: 2403.
+Memory consumption went from 257.2 MB to 255.8 MB.
+Total: 11.763400 ms (FindLiveObjects: 0.149200 ms CreateObjectMapping: 0.032000 ms MarkObjects: 11.414100 ms  DeleteObjects: 0.166400 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+Request timed out while processing request "https://public-cdn.cloud.unity3d.com/config/production", HTTP error code 0
+.[UnityConnect] Request timed out.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-bsh00-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-bsh00 channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Shut down.
+abort_threads: Failed aborting id: 0000000000002C60, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000003D14, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002C60, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000003D14, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3644
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796585598187,"processId":16140,"allocatedMemory":60982106,"memoryLabels":[{"Default":29313},{"Permanent":15236},{"NewDelete":68155},{"Thread":4230384},{"Manager":36127},{"VertexData":488},{"Geometry":816},{"Texture":296},{"Shader":79381},{"Material":24},{"GfxDevice":55617},{"Animation":392},{"Audio":2664},{"FreeType":8},{"FontEngine":49722664},{"Physics":2090},{"Physics2D":16},{"Serialization":720},{"Input":14984},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"ScriptingNativeRuntime":155060},{"BaseObject":2262848},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":1016},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":14203},{"DynamicArray":89934},{"HashMap":63061},{"Utility":2661638},{"Curl":2559},{"PoolAlloc":2056},{"AI":80},{"TypeTree":5341},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":6912},{"WebRequest":4702},{"VR":47994},{"SceneManager":504},{"Video":208},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":384},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":198},{"EditorUtility":133128},{"VersionControl":4},{"Undo":947},{"AssetDatabase":775817},{"EditorGi":328},{"UnityConnect":29232},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2867},{"Licensing":1232},{"AssetReference":32},{"IPCStream":32}]}

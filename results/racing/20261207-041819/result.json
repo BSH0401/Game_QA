@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "20261207-041819",
+  "game": "racing",
+  "game_name": "Racing",
+  "engine": {
+    "type": "unity",
+    "version": "6000.3.11f1",
+    "editor_used": "6000.3.11f1"
+  },
+  "started": "2026-12-07T04:27:03+09:00",
+  "finished": "2026-12-07T04:29:39+09:00",
+  "duration_s": 157,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "33b6f1eec377ac1cc54be41bf446a573b2d9e50f",
+    "short": "33b6f1e",
+    "message": "README에 Windows 빌드 다운로드 링크 추가",
+    "date": "2026-10-23T16:28:29+09:00",
+    "author": "BSH0401",
+    "branch": "main",
+    "dirty": true
+  },
+  "status": "fail",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "pass",
+      "summary": "빌드 씬 1개, 이상 없음",
+      "details": [
+        "빌드 씬: Assets/_Project/Scenes/Race.unity"
+      ],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "pass",
+      "summary": "에셋 879개 · .meta 없음 0 · 짝 없는 .meta 0 · GUID 중복 0",
+      "details": [],
+      "duration_s": 6.5
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "pass",
+      "summary": "스크립트 38개 · 7,831줄 · TODO 0 · 빈 catch 0 · 구식 API 0",
+      "details": [],
+      "duration_s": 0.5
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 245.3MB",
+      "details": [],
+      "duration_s": 0.3
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "pass",
+      "summary": "오류 0 · 경고 0개 · 38초",
+      "details": [],
+      "duration_s": 38.2
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "skip",
+      "summary": "테스트 어셈블리가 없습니다 (Tests 폴더 + .asmdef 를 만들면 자동으로 실행됩니다)",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "fail",
+      "summary": "플레이 중 오류·예외 8건 (씬 1개)",
+      "details": [
+        "Race: 60초 · 2096프레임 · 평균 35fps · 최악 2892ms · 메모리 1.3GB · 오류 0 · 경고 0"
+      ],
+      "duration_s": 109.9
+    }
+  ],
+  "metrics": {
+    "assets": 879,
+    "cs_files": 38,
+    "loc": 7831,
+    "todos": 0,
+    "repo_bytes": 257255635,
+    "compile_s": 38,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "memory_bytes": 1416228534,
+    "worst_frame_ms": 2892,
+    "fps_avg": 34.9,
+    "smoke_errors": 8,
+    "smoke_warnings": 0,
+    "errors": 8,
+    "warnings": 0
+  },
+  "issues": [
+    {
+      "id": "78866591ccb6",
+      "source": "smoke",
+      "severity": "error",
+      "message": "Destroying assets is not permitted to avoid data loss.\nIf you really want to remove an asset use DestroyImmediate (theObject, true);",
+      "stack": "UnityEngine.Object:DestroyImmediate (UnityEngine.Object)\nRacing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)\nRacing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)",
+      "context": "Race · entering · 0.0초",
+      "count": 8
+    }
+  ],
+  "screenshots": [
+    "shots/scene1_1.png",
+    "shots/scene1_2.png",
+    "shots/scene1_3.png"
+  ],
+  "files": [
+    "smoke_log_tail.txt",
+    "smoke_events.jsonl"
+  ],
+  "notes": [],
+  "check_counts": {
+    "pass": 5,
+    "warn": 0,
+    "fail": 1,
+    "skip": 1,
+    "error": 0
+  }
+}
