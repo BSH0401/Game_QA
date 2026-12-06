@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "20261207-044342",
+  "game": "racing",
+  "game_name": "Racing",
+  "engine": {
+    "type": "unity",
+    "version": "6000.3.11f1",
+    "editor_used": "6000.3.11f1"
+  },
+  "started": "2026-12-07T04:43:46+09:00",
+  "finished": "2026-12-07T04:45:57+09:00",
+  "duration_s": 135,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "51802f36af0f79489c05d306b9bfab5d36b00c6f",
+    "short": "51802f3",
+    "message": "플레이 모드 진입 시 'Destroying assets is not permitted' 오류 수정",
+    "date": "2026-12-07T04:43:30+09:00",
+    "author": "BSH0401",
+    "branch": "main",
+    "dirty": false
+  },
+  "status": "fail",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "pass",
+      "summary": "빌드 씬 1개, 이상 없음",
+      "details": [
+        "빌드 씬: Assets/_Project/Scenes/Race.unity"
+      ],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "pass",
+      "summary": "에셋 879개 · .meta 없음 0 · 짝 없는 .meta 0 · GUID 중복 0",
+      "details": [],
+      "duration_s": 0.3
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "pass",
+      "summary": "스크립트 38개 · 7,839줄 · TODO 0 · 빈 catch 0 · 구식 API 0",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 245.3MB",
+      "details": [],
+      "duration_s": 0.3
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "pass",
+      "summary": "오류 0 · 경고 0개 · 24초",
+      "details": [],
+      "duration_s": 23.9
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "skip",
+      "summary": "테스트 어셈블리가 없습니다 (Tests 폴더 + .asmdef 를 만들면 자동으로 실행됩니다)",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "fail",
+      "summary": "플레이 중 오류·예외 1건 (씬 1개)",
+      "details": [
+        "Race: 60초 · 1170프레임 · 평균 19fps · 최악 339ms · 메모리 1.3GB · 오류 1 · 경고 0"
+      ],
+      "duration_s": 106.2
+    }
+  ],
+  "metrics": {
+    "assets": 879,
+    "cs_files": 38,
+    "loc": 7839,
+    "todos": 0,
+    "repo_bytes": 257257199,
+    "compile_s": 24,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "memory_bytes": 1433815177,
+    "worst_frame_ms": 339,
+    "fps_avg": 19.5,
+    "smoke_errors": 1,
+    "smoke_warnings": 0,
+    "errors": 1,
+    "warnings": 0
+  },
+  "issues": [
+    {
+      "id": "21217a802834",
+      "source": "smoke",
+      "severity": "error",
+      "message": "DisplayDialog: URP Material upgrade The Materials in your Project were created using an older version of the Universal Render Pipeline (URP). Unity must upgrade them to be compatible with your current version of URP. \n Unity will re-import all of the Materials in your project, save the upgraded Materials to disk, and check them out in source control if needed.\n Please see the Material upgrade guide in the URP documentation for more information.\nThis should not be called in batch mode.",
+      "stack": "UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()",
+      "context": "Race · play · 0.0초",
+      "count": 1
+    }
+  ],
+  "screenshots": [
+    "shots/scene1_1.png",
+    "shots/scene1_2.png",
+    "shots/scene1_3.png"
+  ],
+  "files": [
+    "smoke_log_tail.txt",
+    "smoke_events.jsonl"
+  ],
+  "notes": [],
+  "check_counts": {
+    "pass": 5,
+    "warn": 0,
+    "fail": 1,
+    "skip": 1,
+    "error": 0
+  }
+}
