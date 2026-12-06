@@ -1,0 +1,14 @@
+{
+  "_설명": "이 파일을 config.local.json 으로 복사해서 쓰세요. 필요한 항목만 남기면 됩니다.",
+  "workspace": "D:/GameQA_workspace",
+  "unity_paths": {
+    "6000.3.11f1": "C:/Program Files/Unity/Hub/Editor/6000.3.11f1/Editor/Unity.exe"
+  },
+  "unity_editor_dirs": ["D:/Unity/Editors"],
+  "allow_unity_version_fallback": true,
+  "defaults": { "smoke_seconds": 45 },
+  "games": {
+    "racing": { "enabled": false },
+    "gear_potion": { "local_path": "D:/Projects/Gear_Potion", "build": true }
+  }
+}

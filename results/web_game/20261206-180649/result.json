@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "20261206-180649",
+  "game": "web_game",
+  "game_name": "프로게이머 키우기",
+  "engine": {
+    "type": "web",
+    "version": ""
+  },
+  "started": "2026-12-06T18:06:49+00:00",
+  "finished": "2026-12-06T18:08:40+00:00",
+  "duration_s": 110,
+  "host": "cloud",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "a1016302a632bfc2cd17b948bd4502f7ff87938a",
+    "short": "a101630",
+    "message": "사이트맵 수정일 갱신 (2026-12-03)",
+    "date": "2026-12-03T17:21:48+09:00",
+    "author": "BSH0401",
+    "branch": "main",
+    "dirty": false
+  },
+  "status": "fail",
+  "checks": [
+    {
+      "id": "static.web",
+      "name": "HTML / 로컬 파일 참조",
+      "category": "static",
+      "status": "pass",
+      "summary": "index.html 269.7KB · <script> 2개 · 깨진 참조 0개",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 473.5KB",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "web.play",
+      "name": "브라우저 실행 + 무작위 플레이",
+      "category": "smoke",
+      "status": "fail",
+      "summary": "오류 2건 · 동작 120회 · 로드 141ms",
+      "details": [
+        "동작 120회 (시드 80055 — 같은 시드로 다시 돌리면 같은 순서) · 서로 다른 버튼 47개",
+        "로드 141ms · DOM 192개 · JS 힙 2.2MB",
+        "localStorage 8.9KB",
+        "차단한 외부 요청(실제 서버에 쓰지 않도록): firestore.googleapis.com 6회",
+        "알림창 2번 (자동 확인)"
+      ],
+      "duration_s": 110.2
+    }
+  ],
+  "metrics": {
+    "html_bytes": 276122,
+    "inline_js_bytes": 193805,
+    "repo_bytes": 484838,
+    "load_ms": 141,
+    "dom_content_loaded_ms": 44,
+    "dom_nodes": 192,
+    "js_heap_bytes": 2294388,
+    "unique_buttons": 47,
+    "local_storage_bytes": 9078,
+    "mobile_overflow_px": 0,
+    "monkey_actions": 120,
+    "monkey_seed": 80055,
+    "errors": 2,
+    "warnings": 0
+  },
+  "issues": [
+    {
+      "id": "d539553d0abc",
+      "source": "web",
+      "severity": "error",
+      "message": "Cannot read properties of null (reading 'ended')",
+      "stack": "TypeError: Cannot read properties of null (reading 'ended')\n    at doAction (http://127.0.0.1:42437/index.html:886:16)\n    at b.onclick (http://127.0.0.1:42437/index.html:3213:73)",
+      "context": "9번째 동작: '🛌\n휴식\n푹 쉬며 재충전\n피로↓↓\n멘탈↑' 클릭",
+      "count": 2
+    }
+  ],
+  "screenshots": [
+    "shots/01_desktop.png",
+    "shots/02_monkey_40.png",
+    "shots/03_monkey_80.png",
+    "shots/04_monkey_120.png",
+    "shots/08_reload.png",
+    "shots/09_mobile.png"
+  ],
+  "files": [],
+  "notes": [],
+  "check_counts": {
+    "pass": 2,
+    "warn": 0,
+    "fail": 1,
+    "skip": 0,
+    "error": 0
+  }
+}

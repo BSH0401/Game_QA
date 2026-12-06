@@ -1,0 +1,68 @@
+{
+  "owner": "BSH0401",
+  "defaults": {
+    "smoke_seconds": 45,
+    "screenshots": 3,
+    "keep_runs": 60
+  },
+  "games": [
+    {
+      "id": "gear_potion", "name": "기어 앤 포션", "repo": "BSH0401/Gear_Potion", "type": "unity",
+      "unity_version": "6000.3.11f1",
+      "description": "2D 마도 자동화 공방 + 포션 상점 타이쿤",
+      "smoke_seconds": 60,
+      "smoke_args": ["-autostart", "-notutorial", "-nosave", "-demo", "-autocontract", "-autohaggle", "-timescale", "3"]
+    },
+    {
+      "id": "mining_cat", "name": "심해탐사냥 (Mining_Cat)", "repo": "BSH0401/Mining_Cat", "type": "unity",
+      "unity_version": "6000.3.13f1",
+      "description": "세로 화면 방치형 (Android)",
+      "smoke_args": ["-autoplay", "-nosave", "-timescale", "3"]
+    },
+    {
+      "id": "fishing", "name": "물고기 인크리멘탈", "repo": "BSH0401/fishing", "type": "unity",
+      "unity_version": "6000.3.11f1",
+      "description": "2D 횡스크롤 인크리멘탈 프로토타입"
+    },
+    {
+      "id": "vampire", "name": "코어 오버클럭", "repo": "BSH0401/vampire", "type": "unity",
+      "unity_version": "6000.3.11f1", "project_path": "CoreOverclock",
+      "description": "탑다운 아레나 오토 슈터 / 로그라이크",
+      "smoke_args": ["-autopilot", "-god", "-timescale", "2"]
+    },
+    {
+      "id": "racing", "name": "Racing", "repo": "BSH0401/racing", "type": "unity",
+      "unity_version": "6000.3.11f1",
+      "description": "3D 오픈 월드 서킷 레이싱",
+      "smoke_seconds": 60,
+      "smoke_args": ["-autostart", "-autopilot"]
+    },
+    {
+      "id": "rpg_game", "name": "달빛 우체국", "repo": "BSH0401/RPG_Game", "type": "unity",
+      "unity_version": "6000.3.11f1",
+      "description": "2D 탑다운 액션 RPG",
+      "smoke_seconds": 180,
+      "smoke_args": ["-playtest", "{game_out}"],
+      "report_problem_regex": "\\[문제\\]",
+      "selftest_name": "자동 플레이테스트 (편지 배달 루트)"
+    },
+    {
+      "id": "re_craft", "name": "RE:CRAFT", "repo": "BSH0401/RE-Craft", "type": "unity",
+      "unity_version": "6000.3.13f1",
+      "description": "3D 분해·복원 시뮬레이션",
+      "smoke_args": ["-autoplay", "-nosave", "-timescale", "2"]
+    },
+    {
+      "id": "3dgame", "name": "3DGame", "repo": "BSH0401/3DGame", "type": "unity",
+      "unity_version": "6000.0.54f1", "project_path": "3DGameEn",
+      "description": "Unity 6 3D 프로젝트"
+    },
+    {
+      "id": "web_game", "name": "프로게이머 키우기", "repo": "BSH0401/Web_Game", "type": "web",
+      "entry": "index.html",
+      "url": "https://bsh0401.github.io/Web_Game/",
+      "description": "HTML 인생 시뮬레이션 웹게임",
+      "monkey_actions": 120
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "id": "20261206-180311",
+  "game": "vampire",
+  "game_name": "코어 오버클럭",
+  "engine": {
+    "type": "unity",
+    "version": "6000.3.11f1"
+  },
+  "started": "2026-12-06T18:03:11+00:00",
+  "finished": "2026-12-06T18:03:11+00:00",
+  "duration_s": 0,
+  "host": "cloud",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "df58c8d37a02338f2ed46dc5f453d8a91ef4a93a",
+    "short": "df58c8d",
+    "message": "로컬 자동 밸런스 테스트 도구 추가 (판별 리포트 + 일괄 실행 스크립트)",
+    "date": "2026-11-06T17:31:31+09:00",
+    "author": "BSH0401",
+    "branch": "main",
+    "dirty": false
+  },
+  "status": "warn",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "pass",
+      "summary": "빌드 씬 1개, 이상 없음",
+      "details": [
+        "빌드 씬: Assets/_Project/Scenes/Arena.unity"
+      ],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "warn",
+      "summary": "에셋 110개 · .meta 없음 0 · 짝 없는 .meta 1 · GUID 중복 0",
+      "details": [
+        "짝 없는 .meta: Assets/Scenes.meta"
+      ],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "pass",
+      "summary": "스크립트 50개 · 6,910줄 · TODO 0 · 빈 catch 0 · 구식 API 0",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 4.4MB",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "skip",
+      "summary": "이 환경에는 Unity 가 없어 실행 검사를 건너뜁니다(정적 검사만).",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "skip",
+      "summary": "이 환경에는 Unity 가 없어 실행 검사를 건너뜁니다(정적 검사만).",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "skip",
+      "summary": "이 환경에는 Unity 가 없어 실행 검사를 건너뜁니다(정적 검사만).",
+      "details": [],
+      "duration_s": 0.0
+    }
+  ],
+  "metrics": {
+    "assets": 110,
+    "cs_files": 50,
+    "loc": 6910,
+    "todos": 0,
+    "repo_bytes": 4589413,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": [],
+  "screenshots": [],
+  "files": [],
+  "notes": [],
+  "check_counts": {
+    "pass": 3,
+    "warn": 1,
+    "fail": 0,
+    "skip": 3,
+    "error": 0
+  }
+}

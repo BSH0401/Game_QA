@@ -1,0 +1,64 @@
+name: QA & 사이트 배포
+
+on:
+  push:
+    branches: [main]
+    paths: ["results/**", "site/**", "games.json", ".github/workflows/qa.yml"]
+  schedule:
+    - cron: "17 18 * * *"   # 매일 03:17 (한국 시간)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: qa-pages
+  cancel-in-progress: false
+
+jobs:
+  web-qa:
+    # 웹게임은 브라우저만 있으면 되므로 GitHub 에서 매일 자동 검사 (새 커밋이 있을 때만)
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: 웹게임 QA
+        env:
+          QA_GH_TOKEN: ${{ secrets.QA_GH_TOKEN }}
+        run: python qa.py run --type web --changed-only || true
+      - name: 결과 커밋
+        run: |
+          git config user.name "game-qa-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add results
+          git diff --cached --quiet || (git commit -m "QA 결과 (GitHub Actions)" && git pull --rebase -X theirs origin main && git push origin HEAD:main)
+
+  deploy:
+    needs: [web-qa]
+    if: always()
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: 사이트 만들기
+        run: |
+          python qa.py index
+          mkdir -p _site
+          cp -r site/. _site/
+          cp -r results _site/results
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: pages
+        uses: actions/deploy-pages@v4

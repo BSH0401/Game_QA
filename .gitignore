@@ -1,0 +1,9 @@
+# QA 작업 폴더 (게임 저장소 사본, Unity Library 캐시)
+/workspace/
+# 이 PC 전용 설정 (Unity 경로 등)
+/config.local.json
+__pycache__/
+*.pyc
+/_site/
+# 생성 파일 (배포할 때 다시 만듦)
+/results/index.json
