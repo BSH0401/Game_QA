@@ -30,6 +30,7 @@ namespace GameQA
         static bool capturing;
         static float worstFrame;
         static int lastFrame = -1;
+        static int unpauseCount;
 
         [Serializable]
         class SceneResult
@@ -172,6 +173,13 @@ namespace GameQA
                         Record(elapsed, "플레이 모드가 예정보다 일찍 끝남");
                         Next();
                         break;
+                    }
+                    if (EditorApplication.isPaused)
+                    {
+                        // 콘솔 'Error Pause' 가 켜져 있으면 예외 한 번에 플레이가 멈춰 0프레임으로 끝난다 → 풀고 계속 진행
+                        if (unpauseCount++ < 3)
+                            WriteLog("QA", "Log", "플레이가 일시정지되어 재개함 (frame " + Time.frameCount + ")", "");
+                        EditorApplication.isPaused = false;
                     }
                     if (Time.frameCount != lastFrame)
                     {
@@ -335,7 +343,7 @@ namespace GameQA
             if (state == null || !state.active) return;
             if (type == LogType.Log) return;
             bool playing = state.phase == "playing";
-            if (playing)
+            if (playing && !IsEditorNoise(stack))
             {
                 if (type == LogType.Warning) state.sceneWarnings++;
                 else state.sceneErrors++;
@@ -343,6 +351,9 @@ namespace GameQA
             string tag = capturing ? "capture" : (playing ? "play" : (state.phase == "" ? "editor" : state.phase));
             WriteLog(tag, type.ToString(), message, stack);
         }
+
+        // 게임 코드와 무관한 에디터 내부 예외 (Python 쪽 DEFAULT_IGNORE_STACK 과 맞춤)
+        static bool IsEditorNoise(string stack) => !string.IsNullOrEmpty(stack) && stack.Contains("UnityEditor.Search.");
 
         static void WriteLog(string phase, string type, string message, string stack)
         {

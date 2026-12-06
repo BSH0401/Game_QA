@@ -20,7 +20,8 @@ INJECT_DIR = "Assets/__GameQA/Editor"
 COMPILE_ERR_RE = re.compile(r"^(?P<file>[^\n(]+\.cs)\((?P<line>\d+),(?P<col>\d+)\): error (?P<code>CS\d+): (?P<msg>.+)$", re.M)
 COMPILE_WARN_RE = re.compile(r"\.cs\(\d+,\d+\): warning CS\d+", re.M)
 FATAL_HINTS = [
-    (re.compile(r"No valid Unity Editor license|license is not valid|Licensing::", re.I),
+    # "[Licensing::...]" 줄은 정상 실행에도 항상 찍히므로 실패 문구만 본다
+    (re.compile(r"No valid Unity Editor license|license is not valid|\[Licensing::\w+\] Error", re.I),
      "Unity 라이선스를 확인할 수 없습니다. Unity Hub 에 로그인하고 Personal 라이선스를 활성화해 두세요."),
     (re.compile(r"another Unity instance is running", re.I),
      "같은 프로젝트를 다른 Unity 가 열고 있습니다."),
@@ -33,6 +34,10 @@ DEFAULT_IGNORE = [
     r"^Microphone",
     r"FMOD failed to initialize the output device",
     r"^Shader warning",
+]
+# 게임 코드와 무관한 Unity 에디터 내부 예외 (스택으로 판별)
+DEFAULT_IGNORE_STACK = [
+    r"UnityEditor\.Search\.",   # 에디터 시작 시 검색 인덱스 초기화 버그 (6000.x)
 ]
 
 
@@ -233,7 +238,8 @@ def run_unity(rep: RunReport, repo_path: Path, game: dict, cfg: dict, opts) -> N
     if not exact:
         rep.note(f"Unity {version} 이 없어 {used} 로 실행했습니다(작업 폴더 사본만 업그레이드됨).")
     rep.data["engine"]["editor_used"] = used
-    tmp = proj / "Temp" / "GameQA_out"
+    # 결과물은 프로젝트 Temp/ 밖에 둔다: Unity 가 종료하면서 Temp/ 를 지워 smoke.json·log.jsonl 이 사라진다.
+    tmp = cfg["workspace"] / "_qa_out" / game["id"]
     shutil.rmtree(tmp, ignore_errors=True)
     tmp.mkdir(parents=True, exist_ok=True)
     step_timeout = game["step_timeout_min"] * 60
@@ -379,9 +385,12 @@ def _step_smoke(rep, exe, proj, tmp, game, opts):
     smoke = read_json(tmp / "smoke.json")
     entries = _read_jsonl(tmp / "log.jsonl")
     ignore = [re.compile(p) for p in DEFAULT_IGNORE + game.get("ignore_patterns", [])]
+    ignore_stack = [re.compile(p) for p in DEFAULT_IGNORE_STACK]
     errs = warns = 0
     for e in entries:
         if e.get("phase") == "QA" or any(rx.search(e.get("message", "")) for rx in ignore):
+            continue
+        if any(rx.search(e.get("stack", "")) for rx in ignore_stack):
             continue
         typ = e.get("type")
         where = f"{e.get('scene', '')} · {e.get('phase')} · {e.get('t', 0)}초"
