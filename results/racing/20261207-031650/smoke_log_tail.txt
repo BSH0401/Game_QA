@@ -1,0 +1,500 @@
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+- Loaded All Assemblies, in  1.324 seconds
+Refreshing native plugins compatible for Editor in 1.71 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.933 seconds
+Domain Reload Profiling: 5251ms
+	BeginReloadAssembly (921ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (211ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (1ms)
+		CreateAndSetChildDomain (433ms)
+	RebuildCommonClasses (51ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (281ms)
+		LoadAssemblies (280ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (199ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (175ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (3934ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (712ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (27ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (173ms)
+			ProcessInitializeOnLoadAttributes (379ms)
+			ProcessInitializeOnLoadMethodAttributes (119ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (2952ms)
+Asset Pipeline Refresh (id=5099dead1bbfd8a4fbb1298c2f8c9a18): Total: 5.458 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=4055 ms
+		Asset DB Callback time: managed=30 ms, native=1 ms
+		Scripting: domain reloads=1, domain reload time=1368 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1340, non-scripts=3164
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 5.041ms
+	ApplyChangesToAssetFolders: 0.412ms
+	Scan: 0.001ms
+	OnSourceAssetsModified: 0.003ms
+	CategorizeAssetsWithTransientArtifact: 0.004ms
+	ProcessAssetsWithTransientArtifactChanges: 4.414ms
+	CategorizeAssets: 59.835ms
+	ImportOutOfDateAssets: 3944.971ms (3937.072ms without children)
+		CompileScripts: 1.683ms
+		CollectScriptTypesHashes: 3.866ms
+		ReloadNativeAssets: 1.363ms
+		UnloadImportedAssets: 0.088ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.612ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.286ms
+	PostProcessAllAssets: 30.578ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.331ms
+	UnloadStreamsBegin: 3.307ms
+	PersistCurrentRevisions: 0.151ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 5.546ms
+	Untracked: 1408.901ms
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+[Racing] forest trees: 24275
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Racing.TrackBuilder:BuildForest (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.World.cs:511)
+Racing.TrackBuilder:BuildWorld (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.World.cs:42)
+Racing.TrackBuilder:Build () (at Assets/_Project/Scripts/TrackBuilder.cs:54)
+Racing.TrackBuilder:OnEnable () (at Assets/_Project/Scripts/TrackBuilder.cs:39)
+
+(Filename: Assets/_Project/Scripts/TrackBuilder.World.cs Line: 511)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            151.532 ms
+	Integration:            1548.926 ms
+	Integration of assets:  85.682 ms
+	Thread Wait Time:       -0.059 ms
+	Total Operation Time:   1786.081 ms
+Asset Pipeline Refresh (id=7355b90d91a25534a811be548ebd0084): Total: 0.046 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+DisplayDialog: URP Material upgrade The Materials in your Project were created using an older version of the Universal Render Pipeline (URP). Unity must upgrade them to be compatible with your current version of URP. 
+ Unity will re-import all of the Materials in your project, save the upgraded Materials to disk, and check them out in source control if needed.
+ Please see the Material upgrade guide in the URP documentation for more information.
+This should not be called in batch mode.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorDialog:DisplayAlertDialogNative (string,UnityEditor.DialogIconType,string,string)
+UnityEditor.EditorDialog:DisplayAlertDialog (string,string,string,UnityEditor.DialogIconType)
+UnityEditor.EditorUtility:DisplayDialog (string,string,string)
+UnityEditor.Rendering.Universal.MaterialReimporter/<>c:<RegisterUpgraderReimport>b__2_0 () (at ./Library/PackageCache/com.unity.render-pipelines.universal@e9f15c489688/Editor/AssetPostProcessors/MaterialPostprocessor.cs:70)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.render-pipelines.universal@e9f15c489688/Editor/AssetPostProcessors/MaterialPostprocessor.cs line 70]
+
+DisplayProgressbar: Material Upgrader re-import
+Start importing Assets/_Project/Materials/TrafficTaillight.mat using Guid(008c79b318fd9844fa9593fe611c8d0b) (NativeFormatImporter) -> (artifact id: '6107b63d04c5d15a25db40d3b55d8463') in 0.0168207 seconds
+Start importing Assets/_Project/Materials/CarPaint.mat using Guid(50f63da8c8f94fc41ae1d733b5e7c402) (NativeFormatImporter) -> (artifact id: '0e3f7ecd19cd2913dce9c5efcadd5759') in 0.0031181 seconds
+Start importing Assets/_Project/Materials/CurbRed.mat using Guid(909a9555c4d8d594d91b99c807f8e43e) (NativeFormatImporter) -> (artifact id: '6dbdce736ac684a37b2a3439aacc0b5f') in 0.0027819 seconds
+Start importing Assets/_Project/Materials/Prop_RoadBarrier.mat using Guid(c0f6f05a6cd555f429770ae99cd0a9de) (NativeFormatImporter) -> (artifact id: '7895a7b4892f429a547e961186a88fa3') in 0.0026119 seconds
+Start importing Assets/_Project/Materials/CountryGrass.mat using Guid(d026b851878a2ae4faa6dd33dfa196ac) (NativeFormatImporter) -> (artifact id: '8c792b11d7470abe96f29efa547f33f0') in 0.0021528 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/Decal.mat using Guid(31d0dcc6f2dd4e4408d18036a2c93862) (NativeFormatImporter) -> (artifact id: '8f3d32c29394a79b41f28a25b53defe8') in 0.0022499 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat using Guid(31321ba15b8f8eb4c954353edc038b1d) (NativeFormatImporter) -> (artifact id: '960643f9fe6857c5d72b0d2fd2085c0e') in 0.0023693 seconds
+Start importing Assets/_Project/Materials/Marker_Blaze.mat using Guid(61ce5f9038665524fb5d99e738d2d286) (NativeFormatImporter) -> (artifact id: 'bcdb41f0c110109d79763c3b3224176c') in 0.0022238 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/Mesh2D-Unlit-Default.mat using Guid(71942363c5608a64bb62421349d39c9c) (NativeFormatImporter) -> (artifact id: 'ef7311a66811940111367c78fa0cdd5d') in 0.002187 seconds
+Start importing Assets/_Project/Materials/Road.mat using Guid(a1e809e02fa0a134ea6c6a36dbce4bb9) (NativeFormatImporter) -> (artifact id: '3b1ec010196a6d662527569e137f3f05') in 0.0022347 seconds
+Start importing Assets/_Project/Materials/Marker_Nova.mat using Guid(f1f9d2ebeea14c147b1658603dad5832) (NativeFormatImporter) -> (artifact id: '44a08fc76f9f9a4bd8d484f1b36ae0d5') in 0.0021895 seconds
+Start importing Assets/_Project/Materials/Leaves.mat using Guid(1227d15324c461e42bd428a2167ca9ca) (NativeFormatImporter) -> (artifact id: '517bbf19db45a95249352551a05c59f5') in 0.0021375 seconds
+Start importing Assets/_Project/Materials/CurbStone.mat using Guid(12dcb0446b4cd50488389d7c58b5f810) (NativeFormatImporter) -> (artifact id: '8b3a307eff9a2bdc1e00f507bb80a286') in 0.0020823 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Emissive.mat using Guid(92f845725428c954b878da352f657fe5) (NativeFormatImporter) -> (artifact id: 'b1f26f5eeb8ffbff6a8f6611506c4115') in 0.0026753 seconds
+Start importing Assets/_Project/Materials/Marker_Rook.mat using Guid(a2a5ed8b9fe47c1469ef2d2a21aec191) (NativeFormatImporter) -> (artifact id: '08c78ce5f257dadc480389321b9104b6') in 0.0022382 seconds
+Start importing Assets/_Project/Materials/Facade_Facade018A.mat using Guid(b23aa398487424642afb4d14505a2417) (NativeFormatImporter) -> (artifact id: '32f28a30fa2f0d01de4740a4752380ba') in 0.0027321 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Gold.mat using Guid(c2e40fa84d53ccd428f640eac126b1fb) (NativeFormatImporter) -> (artifact id: '9f9661d44e363023702c87ca4956e3f6') in 0.0023558 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Mercedes_G.mat using Guid(53f2be13e7276d14baca60f390435921) (NativeFormatImporter) -> (artifact id: '14eccc71c309bc91b652e81202b731cb') in 0.0020636 seconds
+Start importing Assets/_Project/Materials/SirenRed.mat using Guid(6355cfb71a1382c478004833e9b04dac) (NativeFormatImporter) -> (artifact id: '1771e4ac4867c75794ee465a290f4e3a') in 0.0023129 seconds
+Start importing Assets/_Project/Materials/Water.mat using Guid(63969aff65118ab48896fe161d8b9967) (NativeFormatImporter) -> (artifact id: '26d0e3ecf6133f50f289c62a003efe92') in 0.0023281 seconds
+Start importing Assets/_Project/Materials/FoliagePine.mat using Guid(73ed7b18ad77be34cb83da49885f57cd) (NativeFormatImporter) -> (artifact id: 'ab37039018ee98f2b6c40c811f2bfbd9') in 0.0021285 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Metal_Black.mat using Guid(b34b07a45ba63ce47896c9e674f3a7a7) (NativeFormatImporter) -> (artifact id: '2e543c70b0a48798291a154a0176c0e2') in 0.0023155 seconds
+Start importing Assets/_Project/Materials/LampHead.mat using Guid(d38e1676117c4974c972cdaf4ed3262d) (NativeFormatImporter) -> (artifact id: 'ac4c60d881d8bff025980b8af1b2091a') in 0.0021774 seconds
+Start importing Assets/_Project/Materials/CheckpointBlip.mat using Guid(e393c3ba48df1dc40a9be880f3590228) (NativeFormatImporter) -> (artifact id: '3a2c6c298ba18b4da20e08878121bd27') in 0.0020278 seconds
+Start importing Assets/_Project/Materials/SoftParticle.mat using Guid(1415b614235591941b573b09d172af74) (NativeFormatImporter) -> (artifact id: '90a2220396b6143d1edadfe8a4aae02d') in 0.0022017 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/Mesh2D-Lit-Default.mat using Guid(9452ae1262a74094f8a68013fbcd1834) (NativeFormatImporter) -> (artifact id: 'a9f6a1c64081483a70fbc1be53f18baa') in 0.0020083 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Mazda_RX7_FD.mat using Guid(c4783b5a09615334d88141a4fae66caf) (NativeFormatImporter) -> (artifact id: '2cd54156bacadab43febc344c58e84b8') in 0.0022118 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpriteMask-Default.mat using Guid(15d0c3709176029428a0da2f8cecf0b5) (NativeFormatImporter) -> (artifact id: '9b9123c1145efbdb38e316f85cad951e') in 0.0019554 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Ford_Mustang.mat using Guid(555a514c2fe678a4ea8179cc56e96d7a) (NativeFormatImporter) -> (artifact id: '43b7878f9a0bb5e08291841236fb96ab') in 0.002057 seconds
+Start importing Assets/_Project/Materials/Roof.mat using Guid(a5cf5ab4b77f11742bcf6ae2c3f6c1b9) (NativeFormatImporter) -> (artifact id: 'a69c5c88662646116a2b507e21db278b') in 0.0031747 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpatialMappingOcclusion.mat using Guid(b51db210fe78df745a372851b3db949e) (NativeFormatImporter) -> (artifact id: 'e725b235a682e6bf286c10ab07552b74') in 0.0022882 seconds
+Start importing Assets/_Project/Materials/Facade_Facade020B.mat using Guid(162918a090a1f2e45bedb56e92b1b6c2) (NativeFormatImporter) -> (artifact id: '0631cbb7647a56bc53249b203ee75999') in 0.0022151 seconds
+Start importing Assets/_Project/Materials/Marker_Ember.mat using Guid(667ed6e76f16e5a4ab85a8382f8f5ae6) (NativeFormatImporter) -> (artifact id: '8877d459bf9c631c62d6d825522f2796') in 0.002356 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Ground.mat using Guid(761d8e1f988ed2345a28312145c79c6e) (NativeFormatImporter) -> (artifact id: '27ce923cbd5bcc4047b0e855e6fb0af9') in 0.0023997 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/RenderAs2D-Flattening.mat using Guid(b697f6a938056384e968ccf6527dac83) (NativeFormatImporter) -> (artifact id: '5ecfe90ca8080262222ed764ee85060b') in 0.0020546 seconds
+Start importing Assets/_Project/Materials/Black.mat using Guid(b6dbfcbb616cb944582bc1cf441e322a) (NativeFormatImporter) -> (artifact id: '3ac0816d03a9a5318af4e5836aab51ce') in 0.002337 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Honda_NSX.mat using Guid(e6b1dc36637e4ad49a98454150ab1bf8) (NativeFormatImporter) -> (artifact id: 'afe26908e7b6ab1afef3c56449904d50') in 0.0024801 seconds
+Start importing Assets/_Project/Materials/Prop_FireHydrant.mat using Guid(073e530cd0fb86f4e8b1c734141a1e18) (NativeFormatImporter) -> (artifact id: 'dc0a797107c52fe7daac87d461dc6edd') in 0.0022466 seconds
+Start importing Assets/_Project/Materials/Ground.mat using Guid(97202aaaf59ae38409b419ae28d0725d) (NativeFormatImporter) -> (artifact id: '069b1ebc607f8af51fdaffc3317c8f96') in 0.0021926 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/FullscreenInvertColors.mat using Guid(78a08787ca30045abb69f6f7dd878e09) (NativeFormatImporter) -> (artifact id: 'ee24d1240c4d3093a35a8ce9cd6a6123') in 0.0031238 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpatialMappingWireframe.mat using Guid(9875a245ac49007498213638a307faa1) (NativeFormatImporter) -> (artifact id: '40a3a03ad30c23572795ee7951b74454') in 0.0021937 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/ParticlesUnlit.mat using Guid(e823cd5b5d27c0f4b8256e7c12ee3e6d) (NativeFormatImporter) -> (artifact id: 'aa862bff269d59d834f13819255630e6') in 0.0023671 seconds
+Start importing Assets/_Project/Materials/Trunk.mat using Guid(396e00863c9dba946ae3f2fb24c29658) (NativeFormatImporter) -> (artifact id: '2cb5b7ef4b53391151ffc81b5a7641af') in 0.0023128 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/TerrainLit.mat using Guid(594ea882c5a793440b60ff72d896021e) (NativeFormatImporter) -> (artifact id: '32c0756065a4c99773d8b19abfdb7370') in 0.0021873 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat using Guid(a97c105638bdf8b4a8650670310a4cd3) (NativeFormatImporter) -> (artifact id: '6b65b378b739cf40c13c1e455b16dff7') in 0.0021496 seconds
+Start importing Assets/_Project/Materials/Grass.mat using Guid(c97a8ea9fe0d65b40bb8c4b7be628289) (NativeFormatImporter) -> (artifact id: 'b69e7fd560fc4bc29763e6ce076137c6') in 0.0021695 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/White.mat using Guid(f96821bbefeea864b9b418af4b8615ac) (NativeFormatImporter) -> (artifact id: 'b0a10ce88eba78cadb227317064359ad') in 0.0021532 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/SimpleLit.mat using Guid(6a1143ee683302f4aa628c052723efc1) (NativeFormatImporter) -> (artifact id: '4e947c4ad6c49ec8c3dbccd89f2ba9c5') in 0.0024342 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/FallbackMaterial.mat using Guid(8a239b3da89050c4e89ac06b168fc684) (NativeFormatImporter) -> (artifact id: '365f287f19db505f8da5f5a7aa1bdbca') in 0.0026513 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Nissan_R34.mat using Guid(aa4fe8b1d2e65aa4d8153ffabc64a202) (NativeFormatImporter) -> (artifact id: 'edcd85c27e146037cfa79e47e1c6fda2') in 0.0025747 seconds
+Start importing Assets/_Project/Materials/Marker_You.mat using Guid(eae57b78bc2523241956cf047c9f0b7a) (NativeFormatImporter) -> (artifact id: '46a895e2a45623e6cdff3af50bd74e07') in 0.0027169 seconds
+Start importing Assets/_Project/Materials/Gantry.mat using Guid(4ba60b6c2f52be047a4c2850b0ce0177) (NativeFormatImporter) -> (artifact id: 'ef547f4647c403c25d67091f85f189fb') in 0.0024722 seconds
+Start importing Assets/_Project/Materials/Facade_Facade005.mat using Guid(6bd6488903d338042bff4cee407b8245) (NativeFormatImporter) -> (artifact id: '88e41f02b2080046ea3b7d7d800f6843') in 0.0024093 seconds
+Start importing Assets/_Project/Materials/RouteLine.mat using Guid(cb5a25c2c079c09429e977fa6bc20094) (NativeFormatImporter) -> (artifact id: 'dcd93683eba2bad264906ea0ad30737d') in 0.0029152 seconds
+Start importing Assets/_Project/Materials/Bark.mat using Guid(2ca65545363f4704db650294aa902cf2) (NativeFormatImporter) -> (artifact id: 'b9d969e6a0287607367befe1769dc911') in 0.0026495 seconds
+Start importing Assets/_Project/Materials/Facade_Facade001.mat using Guid(4c020112882ec3042b900a5d62aa62fa) (NativeFormatImporter) -> (artifact id: '063a03a09e7d1d3cd8bd854416abe35b') in 0.0025205 seconds
+Start importing Assets/_Project/Materials/FoliageBroadleaf.mat using Guid(4c5dc22bd50f96448b5d4d5113540815) (NativeFormatImporter) -> (artifact id: '16d4355eccac5cccac9ce797857e1a3e') in 0.0023993 seconds
+Start importing Assets/_Project/Materials/SkyDay.mat using Guid(8c2303e39d706964b8764fad6f7fa54a) (NativeFormatImporter) -> (artifact id: '9d4eb5f955d147811d5ac3aa879d0fad') in 0.0022239 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Toyota_Supra_A70.mat using Guid(cc94744cf5602dd48ad32faba4531f91) (NativeFormatImporter) -> (artifact id: 'f584f1e05bc00ecdb581bced73e559bf') in 0.0023869 seconds
+Start importing Assets/_Project/Materials/LampPole.mat using Guid(0dc070af32a9f9649a576daf62903552) (NativeFormatImporter) -> (artifact id: '171efb986f21b0a5335a92a677994fcd') in 0.0028451 seconds
+Start importing Assets/_Project/Materials/CheckpointBeam.mat using Guid(5dc71a173c5a52245840ff5eb069f003) (NativeFormatImporter) -> (artifact id: '4da5b6a346ad85b055760c9bf9852a2b') in 0.0022292 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat using Guid(9dfc825aed78fcd4ba02077103263b40) (NativeFormatImporter) -> (artifact id: '3535407266e63a704ebed07394e8e29d') in 0.0024192 seconds
+Start importing Assets/_Project/Materials/Prop_TrashCan.mat using Guid(ad851b48786f90b4d95416cb5e5270d9) (NativeFormatImporter) -> (artifact id: '803d3172df18fed8d69bb80161ac9890') in 0.0023564 seconds
+Start importing Assets/_Project/Materials/TrafficHeadlight.mat using Guid(dd83ed7d477818c4780bfffa1fb76bd5) (NativeFormatImporter) -> (artifact id: '38f9f9e2138b16b074176bc3c29e2479') in 0.0021308 seconds
+Start importing Assets/_Project/Materials/Facade_Facade006.mat using Guid(0e6426ee31604d5418e633d225e4c683) (NativeFormatImporter) -> (artifact id: 'f90b3e79ca94cbd613e4454c5219d942') in 0.0022017 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Dodge_Charger_Police.mat using Guid(3e5a834f1f9e3a44589429e6abd36ef5) (NativeFormatImporter) -> (artifact id: '82091cb0a44a32248051ea0f679bace0') in 0.002281 seconds
+Start importing Assets/_Project/Materials/SirenBlue.mat using Guid(5e7c5f96bd0387649a5044a06fbb48dd) (NativeFormatImporter) -> (artifact id: '01483895c8dfb1061bb5e0960403b649') in 0.0020765 seconds
+Start importing Assets/_Project/Materials/YellowLine.mat using Guid(7edfa163da9d7c241bc8a716ee5694d9) (NativeFormatImporter) -> (artifact id: '9e220d53f797086fd7ab17d3c56f0d42') in 0.0021112 seconds
+Start importing Assets/_Project/Materials/Barrier.mat using Guid(9e8172163519fe748bae8e73d0c5bf7a) (NativeFormatImporter) -> (artifact id: '5fc64880b212d992e1a67328b608bc7f') in 0.0018947 seconds
+Start importing Assets/_Project/Materials/White.mat using Guid(9e1c4a3c3f0901d47b9ae45c2a616d70) (NativeFormatImporter) -> (artifact id: '01027d9c7801fc24d4bfa648eeec37c3') in 0.0020028 seconds
+Start importing Assets/_Project/Materials/Marker_Viper.mat using Guid(fe381b27f2f9c0d4baec3ff15be3d20e) (NativeFormatImporter) -> (artifact id: '04a2134290c05731920cce9f38ea84bb') in 0.0023661 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Black.mat using Guid(4f1ef37ae953c484bbc5d5e4049147e5) (NativeFormatImporter) -> (artifact id: 'c073248664ba5268b69bc9cf80293393') in 0.0023426 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Mercedes_300SL.mat using Guid(5f68c0c0e543c70478bfaf7a2978c453) (NativeFormatImporter) -> (artifact id: '29f75636bcefd7c22241940ae2a363ac') in 0.0021842 seconds
+Start importing Assets/_Project/Materials/Marker_Spare_Mazda_RX7_FC.mat using Guid(6f80ce5c55a5f574ca6331f474706340) (NativeFormatImporter) -> (artifact id: 'ea1625dc0c8a52718e7cb4d41a0fa20f') in 0.0020614 seconds
+Start importing Assets/_Project/Materials/Facade_Facade019A.mat using Guid(9fd509e660d526a4eb8eea30df836369) (NativeFormatImporter) -> (artifact id: '5a1094586d63ebd1ff958dd0af6fb9ab') in 0.0022016 seconds
+Start importing Assets/_Project/Materials/SkyNight.mat using Guid(af382d97803e1884fa3bafc048b86517) (NativeFormatImporter) -> (artifact id: '1319818bb3caa28ad81994be3f36021d') in 0.0021687 seconds
+Start importing Assets/_Project/Materials/Sidewalk.mat using Guid(dfa18729fe0879841bd577a158b10ebf) (NativeFormatImporter) -> (artifact id: 'ecaf4e05ced117cf62c2caaf212931e2') in 0.0023232 seconds
+Start importing Assets/_Project/Materials/NitroFlame.mat using Guid(ffbb9932e690423448a4b29e594d20d0) (NativeFormatImporter) -> (artifact id: '6b5bd4a9e4d626bd72555e362ea50685') in 0.0020702 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Black.ttf using Guid(1062c701058745940ae5dca6219c64c8) (TrueTypeFontImporter) -> (artifact id: '2d561f5b87d8722698d7fe7950198ec0') in 0.0046675 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Regular.ttf using Guid(30dc370b164eefc43b95744fc796dad0) (TrueTypeFontImporter) -> (artifact id: 'ac8613a3ab90cc91012c806dd5061c6e') in 0.0034356 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-ThinItalic.ttf using Guid(b2ea3b3f1765e544b9eb5bd1a93a91ce) (TrueTypeFontImporter) -> (artifact id: 'f1d111e632864e6c771e7681fc073a57') in 0.0037555 seconds
+Start importing Packages/com.unity.render-pipelines.core/Runtime/Debugging/Prefabs/Fonts/PerfectDOSVGA437.ttf using Guid(74a5091d8707f334b9a5c31ef71a64ba) (TrueTypeFontImporter) -> (artifact id: '792a09fd742bfb275c78c9535a0380b9') in 0.003192 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Medium.ttf using Guid(a51a3aebb43ac044989270407476b208) (TrueTypeFontImporter) -> (artifact id: 'de21cd48792519797b1fa63e77bfa5e5') in 0.0034997 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Bold.ttf using Guid(3750c318f40cab44a97d3a81beaefeb3) (TrueTypeFontImporter) -> (artifact id: 'd618dc5260c03a095be54af110dc360e') in 0.003776 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Italic.ttf using Guid(c839255fc8f6b4b4d90bf8c1af9f9bd1) (TrueTypeFontImporter) -> (artifact id: '7c208dcc28859e97c444a41343076713') in 0.0042668 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Thin.ttf using Guid(19a9abb883540be48b75b951a927ae03) (TrueTypeFontImporter) -> (artifact id: '02329869b977e1e11589b453eccbc67f') in 0.0038491 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-MediumItalic.ttf using Guid(d93c1bc57fdf1ac4dad1bf04fac05464) (TrueTypeFontImporter) -> (artifact id: 'e86fdaeda2cb2d2b6364616a2d1ed46a') in 0.0039689 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-BlackItalic.ttf using Guid(f95147a9bab9fe649b8070170fa7ebd2) (TrueTypeFontImporter) -> (artifact id: '3e0bec5b8657fd2ae0acc1a27cdb96de') in 0.0035698 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Light.ttf using Guid(2a29e27936eb547458f646f71125b264) (TrueTypeFontImporter) -> (artifact id: '154447e5361566b122af9eb5705a15a4') in 0.0039431 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-LightItalic.ttf using Guid(5e63515167650a541b309ba3bfd4db3d) (TrueTypeFontImporter) -> (artifact id: 'dfcaff9cda82c680d59f6c0ef4ee456a') in 0.0037332 seconds
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-BoldItalic.ttf using Guid(dfb97a9307a577a41bcacba34b9a7e32) (TrueTypeFontImporter) -> (artifact id: 'a179d9da234083bd81e55dec78dbad7f') in 0.0033688 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/BuiltIn/BuiltIn Lit Basic.shadergraph using Guid(2019d78ad3d1c5c4a8d309a857ca449f) (ScriptedImporter) -> (artifact id: 'f9c1be7082f2beb3559fa852b5bf16dc') in 0.3866756 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/ArnoldStandardSurface/ArnoldStandardSurfaceTransparent.shadergraph using Guid(30fa68ce467463643a86b839ca0eb195) (ScriptedImporter) -> (artifact id: '735bf40201ae0d5bb5bbbf5901d975d1') in 0.2203827 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractiveMasked.shadergraph using Guid(80aa867ac363ac043847b06ad71604cd) (ScriptedImporter) -> (artifact id: '3dfc2b67aba82ad5efc3b3eb3e2a5183') in 0.1883888 seconds
+Start importing Packages/com.unity.cloud.gltfast/Runtime/Shader/URP/glTF-pbrMetallicRoughness-Clearcoat.shadergraph using Guid(c18c97ae1ce021b4980c5d19a54f0d3c) (ScriptedImporter) -> (artifact id: 'c2d9d854deb9af7a97368af6f47c6516') in 0.3664262 seconds
+Start importing Packages/com.unity.cloud.gltfast/Runtime/Shader/HDRP/glTF-pbrMetallicRoughnessStackLit.shadergraph using Guid(429ab83ee9ef05b4f8a76e58ea5d5ad4) (ScriptedImporter) -> (artifact id: 'd6fb8fc171db811932f2bf6ffb60756d') in 0.3668884 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/0_Lit Basic.shadergraph using Guid(a2407126e3372f64cacb75ed466a5621) (ScriptedImporter) -> (artifact id: '9cf7517369fe13acef9d15968c62a915') in 0.1659602 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/Unlit Simple.shadergraph using Guid(2476a2d151e824143af40dce1fc93a12) (ScriptedImporter) -> (artifact id: '5e5d08aa435b1f70faad8923707a865a') in 0.1531778 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/2D/VFXSpriteLit.shadergraph using Guid(24a73dccd7b6fad4798be282f96a21f4) (ScriptedImporter) -> (artifact id: 'd780a12f59d66965e98009e99d9f1681') in 0.1313943 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/PhysicalMaterial3DsMax/PhysicalMaterial3DsMax.shadergraph using Guid(44245ab89240f51459a5077d7145c452) (ScriptedImporter) -> (artifact id: '23c92a7f040b2f234a889b00ea41c902') in 0.1977224 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/2D/1_2D Sprite Unlit.shadergraph using Guid(25a0ebb4827f3cc47a1af2c79005f65b) (ScriptedImporter) -> (artifact id: '610407d81f1ce195c6f1445610820913') in 0.1247876 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/BuiltIn/BuiltIn Unlit Basic.shadergraph using Guid(9618d41bb71f74048bb6cace8785b93d) (ScriptedImporter) -> (artifact id: 'b31bfd44ff15e990a7083285858ac5e2') in 0.0989685 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/2_Particle Lit.shadergraph using Guid(a680d9a9f8b66514abbfd3ae1c8f77f7) (ScriptedImporter) -> (artifact id: 'b344170dd02bb4ad27ad7908b636ddb1') in 0.1874099 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/UITKBasicTemplate.shadergraph using Guid(0738648e2f2f84b489a2f0076b69e30a) (ScriptedImporter) -> (artifact id: '3b838e84e96521d5c18864131c07b202') in 0.0988173 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/1_Decal Material Volume.shadergraph using Guid(1716ff8c1e51af14280cc97fbcba3b11) (ScriptedImporter) -> (artifact id: '2ea556bc8aea673d6c2518b75ff94613') in 0.1877476 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/ArnoldStandardSurface/ArnoldStandardSurface.shadergraph using Guid(3739e562a03fc0b4982d8aa66cc50865) (ScriptedImporter) -> (artifact id: '8c2c3e3347a9e676c33e216878b9c8fb') in 0.1738028 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/2D/VFXSpriteUnlit.shadergraph using Guid(d7288f66e4fb0634c9afef98c31b722a) (ScriptedImporter) -> (artifact id: 'd356f2999c15118b7b85fa20d10d61fd') in 0.0991999 seconds
+Start importing Packages/com.unity.cloud.gltfast/Runtime/Shader/glTF-unlit.shadergraph using Guid(c87047c884d9843f5b0f4cce282aa760) (ScriptedImporter) -> (artifact id: 'd20a5d70453f45e0e796f980288e71a6') in 0.210864 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/0_Decal Simple.shadergraph using Guid(39144937a5efe954dac51acbbe54157e) (ScriptedImporter) -> (artifact id: '21132c92ed55e57d63ccf75fa8a94393') in 0.190771 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree8_PBRLit.shadergraph using Guid(9920c1f1781549a46ba081a2a15a16ec) (ScriptedImporter) -> (artifact id: 'a1d21e24dac4f57080f69a8a8650f9b4') in 0.3266575 seconds
+Start importing Packages/com.unity.cloud.gltfast/Runtime/Shader/glTF-pbrMetallicRoughness.shadergraph using Guid(b9d29dfa1474148e792ac720cbd45122) (ScriptedImporter) -> (artifact id: '2bc586dfbf4768fa606070a356d80c34') in 0.3052505 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/Materials/PhysicalMaterial3DsMax/PhysicalMaterial3DsMaxTransparent.shadergraph using Guid(1a207e3bee00db44b940e6f362a8e148) (ScriptedImporter) -> (artifact id: 'b7ee5120bd2a0ba2f8ffbd3a283822e2') in 0.1818402 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/UGUI Canvas Basic.shadergraph using Guid(5a4a765e921b8554eb959f7cf697b3be) (ScriptedImporter) -> (artifact id: '449d656a785ef2cc90fd72779ee030c7') in 0.1311452 seconds
+Start importing Packages/com.unity.cloud.gltfast/Runtime/Shader/glTF-pbrSpecularGlossiness.shadergraph using Guid(9a07dad0f3c4e43ff8312e3b5fa42300) (ScriptedImporter) -> (artifact id: 'f380888720bd1ff359a004702522c044') in 0.3190435 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/Decal.shadergraph using Guid(9b4e681081e2b4c469111bb649e2f7ee) (ScriptedImporter) -> (artifact id: '549a7566597acc8d585c68e4e0cb3229') in 0.148427 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree9_URP.shadergraph using Guid(cbd3e1cc4ae141c42a30e33b4d666a61) (ScriptedImporter) -> (artifact id: '8846596d13c70c699d69650960391332') in 0.2641508 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/FullscreenInvertColors.shadergraph using Guid(fb6390f650ca44a5ba3246d8dda47927) (ScriptedImporter) -> (artifact id: '88999bcacb6810bd57318c75fbae9dff') in 0.09376 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractiveTransparent.shadergraph using Guid(5c81372d981403744adbdda4433c9c11) (ScriptedImporter) -> (artifact id: '9ab15ed9b6bf0df493d78692edb2a81d') in 0.1708533 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/Terrain Standard 4 Layers URP.shadergraph using Guid(bc3def193b270c649b041063a70a1a1f) (ScriptedImporter)Shader 'Hidden/Terrain/Terrain Standard 4 Layers URP': dependency 'AddPassShader' shader 'Hidden/Hidden/Terrain/Terrain Standard 4 Layers URP_AddPass' not found
+Shader 'Hidden/Terrain/Terrain Standard 4 Layers URP': dependency 'BaseMapGenShader' shader 'Hidden/Hidden/Terrain/Terrain Standard 4 Layers URP_BaseMapGen' not found
+Shader 'Hidden/Terrain/Terrain Standard 4 Layers URP': dependency 'AddPassShader' shader 'Hidden/Hidden/Terrain/Terrain Standard 4 Layers URP_AddPass' not found
+Shader 'Hidden/Terrain/Terrain Standard 4 Layers URP': dependency 'BaseMapGenShader' shader 'Hidden/Hidden/Terrain/Terrain Standard 4 Layers URP_BaseMapGen' not found
+ -> (artifact id: '55323e909f3f55399383c8961d355347') in 0.4985899 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/UGUI Canvas Meter.shadergraph using Guid(9d4e8ca8c5046914c87ca6ccef140dac) (ScriptedImporter) -> (artifact id: '8fd577be0b70f863456f5a19bdedaca3') in 0.1210078 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/2D/0_2D Sprite Lit.shadergraph using Guid(bde135b320597544b9ac325092409f8b) (ScriptedImporter) -> (artifact id: 'b37b0f3d7bc5f6550ac6f32f8d02a83f') in 0.139473 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractive.shadergraph using Guid(0e9d5a909a1f7e84882a534d0d11e49f) (ScriptedImporter) -> (artifact id: 'ebc6dccf0566f408e2f77ef3ba8ac5a6') in 0.2738335 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/UITKFullTemplate.shadergraph using Guid(3e01bbae25716b24ea9da11102b44902) (ScriptedImporter) -> (artifact id: '55849b3a1435b52eac9d21a8ad19f0e0') in 0.099221 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Custom Render Texture.shadergraph using Guid(7ef2cf71ad164fe479662ae612dff99e) (ScriptedImporter) -> (artifact id: '1bec025da4b8c728cce6f11cb32c0017') in 0.0339203 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/1_Lit Full.shadergraph using Guid(aee84ce0dab81b049bb88017d78a63cd) (ScriptedImporter) -> (artifact id: '0e3d9f9c0dfd5e2fb28bb6f42bbd2ea1') in 0.2654712 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/Terrain Simple.shadergraph using Guid(def488a52add6574d9f295a507032cb8) (ScriptedImporter)Shader 'Hidden/Terrain/Terrain Simple': dependency 'AddPassShader' shader 'Hidden/Hidden/Terrain/Terrain Simple_AddPass' not found
+Shader 'Hidden/Terrain/Terrain Simple': dependency 'BaseMapGenShader' shader 'Hidden/Hidden/Terrain/Terrain Simple_BaseMapGen' not found
+Shader 'Hidden/Terrain/Terrain Simple': dependency 'AddPassShader' shader 'Hidden/Hidden/Terrain/Terrain Simple_AddPass' not found
+Shader 'Hidden/Terrain/Terrain Simple': dependency 'BaseMapGenShader' shader 'Hidden/Hidden/Terrain/Terrain Simple_BaseMapGen' not found
+ -> (artifact id: '51d9cd536f58bd403b80f7516a2adf42') in 0.3169097 seconds
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/0_Particle Unlit.shadergraph using Guid(af66091e0eca0c04a9c3584ae867418a) (ScriptedImporter) -> (artifact id: '07f35863f14ca6c62cc2381fe31a6588') in 0.1423391 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/2D/2_2D Sprite Custom Lit.shadergraph using Guid(bfad0aba0faa90547b68abd10bb6be86) (ScriptedImporter) -> (artifact id: '2bbd86a5523350fdd8047553d11e7a52') in 0.1173537 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/Fullscreen Basic URP.shadergraph using Guid(df41eefe8c13d444ca890dddbbc61f8d) (ScriptedImporter) -> (artifact id: '5df301ab73d10a074093e0fcf711bf87') in 0.0831371 seconds
+Start importing Assets/_Project/ThirdParty/PolyHaven/Props/concrete_road_barrier/concrete_road_barrier.fbx using Guid(50e79a3bbf01e844e8c31489bbb6309b) (FBXImporter) -> (artifact id: '4b4ab34a7050113067d2ef3ab477c40f') in 0.1842681 seconds
+Start importing Assets/_Project/ThirdParty/PolyHaven/Props/metal_trash_can/metal_trash_can.fbx using Guid(414044ceee036264b8592b8ceca80698) (FBXImporter) -> (artifact id: 'c0c99decd9b063e2dad7892331486145') in 0.0438982 seconds
+Start importing Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/Mesh/SamplesFixture.fbx using Guid(b28fa67a0ff82c5478f27368dc627683) (FBXImporter) -> (artifact id: 'c94d99449f98254de0010f713f1e4115') in 0.0172778 seconds
+Start importing Assets/_Project/ThirdParty/PolyHaven/Props/fire_hydrant/fire_hydrant.fbx using Guid(8301c7cf95a29354586acf7526c9ac08) (FBXImporter) -> (artifact id: 'a4680cb91e8ae121276e13a8292a23fe') in 0.1168963 seconds
+Start importing Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/Mesh/SamplesFloorSpotlight.fbx using Guid(1dbf28c1bb322474d981b2dc555e28b0) (FBXImporter) -> (artifact id: 'ccceda26345b05f74368d2fd7b44e83d') in 0.0196218 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Mazda_RX7_FD/Mazda_RX7_FD.gltf using Guid(108cc461140458149b65bc33ee568719) (ScriptedImporter) -> (artifact id: 'e4c20163f3e3ec2192fcd346de289740') in 0.2906049 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Mercedes_300SL/Mercedes_300SL.gltf using Guid(41d00ae0b6b3b934f857d12eb3798354) (ScriptedImporter) -> (artifact id: '97ad4a6882b648b27f658a49f0afc168') in 0.0261964 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/CrownVic_Police/CrownVic_Police.gltf using Guid(519472cfa67b1c4419f52b8304f4b22b) (ScriptedImporter) -> (artifact id: '092a614b7062e0668b393e8bbc4ef052') in 0.7512525 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/CrownVic_Taxi/CrownVic_Taxi.gltf using Guid(63c10adea975dc74badb8a607e7dc07a) (ScriptedImporter) -> (artifact id: '8e8ea4987cffdacdfb4bacb33e625d47') in 0.6604319 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Dodge_Charger_Police/Dodge_Charger_Police.gltf using Guid(3483eebcc684d744a8f5b52bc489ca6b) (ScriptedImporter) -> (artifact id: '58ec776d7f3e76ff4a37ab6b8c196be7') in 0.110795 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Pack_Sport/Pack_Sport.gltf using Guid(b634ca626e32f744eb28e2ede10db4b4) (ScriptedImporter) -> (artifact id: '2ffff3da4f721dc865d422b72a923db4') in 0.1277233 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Ford_Mustang/Ford_Mustang.gltf using Guid(f65880ee60f63f94995f88ef6ea9f477) (ScriptedImporter) -> (artifact id: '682269f66fc2caa5e52608896a40de64') in 0.2292294 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Nissan_R34/Nissan_R34.gltf using Guid(775be7255d513544292d40281dcdec58) (ScriptedImporter) -> (artifact id: 'ac7c4ef06876c071630cc732119e23a2') in 0.1276421 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Toyota_Supra_A70/Toyota_Supra_A70.gltf using Guid(88eeb881be807814d819403dc96ced79) (ScriptedImporter) -> (artifact id: '942b2e563fce1cebd6c10ca22b62fe7d') in 1.0097804 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Honda_NSX/Honda_NSX.gltf using Guid(6b455caf86dca2047b7dc13f2d21d9bc) (ScriptedImporter) -> (artifact id: 'd2bbd1485cff1026e28d6e489d20cdfe') in 0.1223859 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Porsche_930/Porsche_930.gltf using Guid(0cd6fb501141af94792e4bfcaaf7fbf6) (ScriptedImporter) -> (artifact id: 'ef3ff5b8d12dbd4cb768f1bb1680f06e') in 0.095562 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Pack_SUV/Pack_SUV.gltf using Guid(6c6bece3f93dc414c841a5bc4304a491) (ScriptedImporter) -> (artifact id: '4c323e87b8fecd1041f1da8ab310f213') in 0.1283547 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Mercedes_G/Mercedes_G.gltf using Guid(7c1abfc621da7d04b96ab6517ce000ed) (ScriptedImporter) -> (artifact id: '563a5450e27d8323bbaabf7c036a4e31') in 0.0203376 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/Mazda_RX7_FC/Mazda_RX7_FC.gltf using Guid(ee45303cbe4a2bf48b3ba63ebf044351) (ScriptedImporter) -> (artifact id: '3aaf8e960b346bf9d81e5159bd00e07c') in 0.1013018 seconds
+Start importing Assets/_Project/ThirdParty/Sketchfab/BMW_M3_E30/BMW_M3_E30.gltf using Guid(df43d9318c653ae4fa5177c5f0fe2c19) (ScriptedImporter) -> (artifact id: '96a0361766ceb8c486501f6eb5d277bd') in 0.6617578 seconds
+Refreshing native plugins compatible for Editor in 2.86 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=573f63c5e3c7772408b85f9e4f17e3ff): Total: 13.402 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	Summary:
+		Imports: total=149 (actual=149, local cache=0, cache server=0)
+		Asset DB Process Time: managed=34 ms, native=12948 ms
+		Asset DB Callback time: managed=132 ms, native=286 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1340, non-scripts=3164
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 212
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 0.001ms
+	ApplyChangesToAssetFolders: 0.094ms
+	Scan: 30.779ms
+	OnSourceAssetsModified: 0.001ms
+	CategorizeAssetsWithTransientArtifact: 0.160ms
+	ProcessAssetsWithTransientArtifactChanges: 0.061ms
+	CategorizeAssets: 1.884ms
+	ImportOutOfDateAssets: 12945.844ms (-85.533ms without children)
+		ImportManagerImport: 12931.119ms (187.371ms without children)
+			ImportInProcess: 12736.244ms
+			UpdateCategorizedAssets: 7.505ms
+		ReloadNativeAssets: 0.535ms
+		UnloadImportedAssets: 12.658ms
+		ReloadImportedAssets: 85.847ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.585ms
+		InitializingProgressBar: 0.006ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.002ms
+		OnDemandSchedulerStart: 0.624ms
+	PostProcessAllAssets: 409.536ms
+	Hotreload: 8.928ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.190ms
+	UnloadStreamsBegin: 0.003ms
+	PersistCurrentRevisions: 0.391ms
+	UnloadStreamsEnd: 0.455ms
+	Untracked: 3.566ms
+
+Start importing Assets/_Project/Materials/Facade_Facade018A.mat using Guid(b23aa398487424642afb4d14505a2417) (NativeFormatImporter) -> (artifact id: '3f4a89f83d9c1fe35f7c481305ba285e') in 0.0037028 seconds
+Start importing Assets/_Project/Materials/LampHead.mat using Guid(d38e1676117c4974c972cdaf4ed3262d) (NativeFormatImporter) -> (artifact id: '369f1841b65a060231bbef19bfee71db') in 0.002265 seconds
+Start importing Assets/_Project/Materials/Facade_Facade020B.mat using Guid(162918a090a1f2e45bedb56e92b1b6c2) (NativeFormatImporter) -> (artifact id: '88243e45278f1c6922e5843da5d11274') in 0.0023226 seconds
+Start importing Assets/_Project/Materials/Facade_Facade005.mat using Guid(6bd6488903d338042bff4cee407b8245) (NativeFormatImporter) -> (artifact id: 'c77572629c2aa9911c8497aff17a05dd') in 0.0024285 seconds
+Start importing Assets/_Project/Materials/Facade_Facade001.mat using Guid(4c020112882ec3042b900a5d62aa62fa) (NativeFormatImporter) -> (artifact id: '1c75f9c95b617845b1e7cf29a0a68f4f') in 0.0022279 seconds
+Start importing Assets/_Project/Materials/Facade_Facade006.mat using Guid(0e6426ee31604d5418e633d225e4c683) (NativeFormatImporter) -> (artifact id: 'c4bcee2f9e16a4c86c32e0821fdabead') in 0.0020031 seconds
+Start importing Assets/_Project/Materials/Facade_Facade019A.mat using Guid(9fd509e660d526a4eb8eea30df836369) (NativeFormatImporter) -> (artifact id: '6fa458ea61e726c52f135c4183d1394d') in 0.0017845 seconds
+Refreshing native plugins compatible for Editor in 1.65 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5c7b40a5cdbf7614da608f1806f430d0): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start Indexing on Editor startup
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at UnityEditor.Search.SearchDatabase+<EnumerateAll>d__80.MoveNext () [0x00106] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at System.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) [0x00045] in <80564d689e48448fa2a7101993ee7201>:0 
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <80564d689e48448fa2a7101993ee7201>:0 
+  at UnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () [0x00006] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at UnityEditor.Search.SearchInit.IndexationOnStartup () [0x0000c] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at UnityEditor.EditorApplication.Internal_CallDelayFunctions () [0x0002c] in <2e4eaf245b924ed1b8c17467295ae042>:0 
+
+Created GICache directory at ~/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.028s, timestamps: [26.049 - 26.077]
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            11.875 ms
+	Integration:            1479.776 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.027 ms
+	Total Operation Time:   1491.681 ms
+Unloading 460 unused Assets / (67.7 MB). Loaded Objects now: 51932.
+Memory consumption went from 1.12 GB to 1.05 GB.
+Total: 26.513400 ms (FindLiveObjects: 3.591900 ms CreateObjectMapping: 0.568300 ms MarkObjects: 15.853500 ms  DeleteObjects: 6.497500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+TrimDiskCacheJob: Current cache size 0mb
+Start importing Assets/Settings/PC_RPAsset.asset using Guid(4b83569d67af61e458304325a23e5dfd) (NativeFormatImporter) -> (artifact id: '56c4e1b551cc05d01b86cf02c771947d') in 0.006537 seconds
+Refreshing native plugins compatible for Editor in 2.01 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5850b4ef9219b034f9e90d558217c6dd): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+GameQA.GameQARunner:Finish () (at Assets/__GameQA/Editor/GameQARunner.cs:248)
+GameQA.GameQARunner:StartScene () (at Assets/__GameQA/Editor/GameQARunner.cs:117)
+GameQA.GameQARunner:Next () (at Assets/__GameQA/Editor/GameQARunner.cs:230)
+GameQA.GameQARunner:Tick () (at Assets/__GameQA/Editor/GameQARunner.cs:198)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+GameQA.GameQARunner:Finish () (at Assets/__GameQA/Editor/GameQARunner.cs:248)
+GameQA.GameQARunner:StartScene () (at Assets/__GameQA/Editor/GameQARunner.cs:117)
+GameQA.GameQARunner:Next () (at Assets/__GameQA/Editor/GameQARunner.cs:230)
+GameQA.GameQARunner:Tick () (at Assets/__GameQA/Editor/GameQARunner.cs:198)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+GameQA.GameQARunner:Finish () (at Assets/__GameQA/Editor/GameQARunner.cs:248)
+GameQA.GameQARunner:StartScene () (at Assets/__GameQA/Editor/GameQARunner.cs:117)
+GameQA.GameQARunner:Next () (at Assets/__GameQA/Editor/GameQARunner.cs:230)
+GameQA.GameQARunner:Tick () (at Assets/__GameQA/Editor/GameQARunner.cs:198)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+Destroying assets is not permitted to avoid data loss.
+If you really want to remove an asset use DestroyImmediate (theObject, true);
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object)
+Racing.TrackBuilder:DestroyGenerated (UnityEngine.GameObject) (at Assets/_Project/Scripts/TrackBuilder.cs:519)
+Racing.TrackBuilder:OnDisable () (at Assets/_Project/Scripts/TrackBuilder.cs:529)
+GameQA.GameQARunner:Finish () (at Assets/__GameQA/Editor/GameQARunner.cs:248)
+GameQA.GameQARunner:StartScene () (at Assets/__GameQA/Editor/GameQARunner.cs:117)
+GameQA.GameQARunner:Next () (at Assets/__GameQA/Editor/GameQARunner.cs:230)
+GameQA.GameQARunner:Tick () (at Assets/__GameQA/Editor/GameQARunner.cs:198)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[Assets/_Project/Scripts/TrackBuilder.cs line 529]
+
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-bsh00-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-bsh00 channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Shut down.
+Cleanup mono
+abort_threads: Failed aborting id: 00000000000057EC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000057EC, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3648
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796582467905,"processId":34824,"allocatedMemory":17433847,"memoryLabels":[{"Default":29313},{"Permanent":15236},{"NewDelete":70435},{"Thread":4230384},{"Manager":824381},{"VertexData":2936},{"Geometry":816},{"Texture":296},{"Shader":80533},{"Material":8802},{"GfxDevice":56769},{"Animation":392},{"Audio":2664},{"Font":1782565},{"FreeType":50552},{"FontEngine":736},{"Physics":2090},{"Physics2D":16},{"Serialization":656},{"Input":14984},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"MonoCode":64},{"ScriptingNativeRuntime":155060},{"BaseObject":1620208},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":3933},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":14126},{"DynamicArray":122433},{"HashMap":85853},{"Utility":2661638},{"Curl":3391},{"PoolAlloc":2392},{"AI":80},{"TypeTree":5341},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":6768},{"WebRequest":10121},{"VR":47994},{"SceneManager":504},{"Video":208},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":384},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":96},{"EditorUtility":173662},{"VersionControl":4},{"Undo":947},{"AssetDatabase":4849947},{"EditorGi":328},{"UnityConnect":29232},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2867},{"Licensing":1232},{"AssetReference":32},{"IPCStream":32}]}

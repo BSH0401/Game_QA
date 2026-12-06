@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "20261207-031650",
+  "game": "3dgame",
+  "game_name": "3DGame",
+  "engine": {
+    "type": "unity",
+    "version": "6000.0.54f1",
+    "editor_used": "6000.3.13f1"
+  },
+  "started": "2026-12-07T03:51:13+09:00",
+  "finished": "2026-12-07T03:54:04+09:00",
+  "duration_s": 175,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "daf1ade3230c01535fccdac04b9b24d5142b603b",
+    "short": "daf1ade",
+    "message": "헬로 월드 추가",
+    "date": "2025-09-16T10:21:16+09:00",
+    "author": "BSH0401",
+    "branch": "master",
+    "dirty": false
+  },
+  "status": "fail",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "pass",
+      "summary": "빌드 씬 0개, 이상 없음",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "pass",
+      "summary": "에셋 3개 · .meta 없음 0 · 짝 없는 .meta 0 · GUID 중복 0",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "pass",
+      "summary": "스크립트 1개 · 14줄 · TODO 0 · 빈 catch 0 · 구식 API 0",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 113.9KB",
+      "details": [],
+      "duration_s": 0.1
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "pass",
+      "summary": "오류 0 · 경고 0개 · 108초",
+      "details": [],
+      "duration_s": 107.7
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "skip",
+      "summary": "테스트 어셈블리가 없습니다 (Tests 폴더 + .asmdef 를 만들면 자동으로 실행됩니다)",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "fail",
+      "summary": "스모크 플레이가 끝까지 돌지 못함 — Unity 라이선스를 확인할 수 없습니다. Unity Hub 에 로그인하고 Personal 라이선스를 활성화해 두세요.",
+      "details": [
+        "Memory consumption went from 128.1 MB to 128.1 MB.\nTotal: 9.971100 ms (FindLiveObjects: 0.328900 ms CreateObjectMapping: 0.094700 ms MarkObjects: 9.498100 ms  DeleteObjects: 0.047000 ms)\n\n[UnityConnectServicesConfig] config is NOT valid, switching to default\nKilling ADB server in 2.2191992 seconds.\n[Physics::Module] Cleanup current backend.\n[Physics::Module] Id: 0xf2b8ea05\nInput System module state changed to: ShutdownInProgress.\nInput System polling thread exited.\nInput System module state changed to: Shutdown.\n[Licensing::IpcConnector] LicenseClient-bsh00-notifications channel disconnected successfully.\n[Licensing::IpcConnector] LicenseClient-bsh00 channel disconnected successfully.\nAcceleratorClientConnectionCallback - disconnected - :0\nShut down.\nCleanup mono\nabort_threads: Failed aborting id: 000000000000365C, mono_thread_manage will ignore it\n\nabort_threads: Failed aborting id: 0000000000008240, mono_thread_manage will ignore it\n\nabort_threads: Failed aborting id: 000000000000365C, mono_thread_manage will ignore it\n\nabort_threads: Failed aborting id: 0000000000008240, mono_thread_manage will ignore it\n\ndebugger-agent: Unable to listen on 3632\n[usbmuxd] Stop listen thread\n[usbmuxd] Listen thread exiting\nChecking for leaked weakptr:\n  Found no leaked weakptrs.\n[Package Manager] Server process was shutdown\n##utp:{\"type\":\"MemoryLeaks\",\"version\":2,\"phase\":\"Immediate\",\"time\":1796583244071,\"processId\":35660,\"allocatedMemory\":12279267,\"memoryLabels\":[{\"Default\":29313},{\"Permanent\":15236},{\"NewDelete\":67931},{\"Thread\":4230344},{\"Manager\":36061},{\"VertexData\":8},{\"Geometry\":816},{\"Texture\":296},{\"Shader\":79381},{\"Material\":24},{\"GfxDevice\":55265},{\"Animation\":392},{\"Audio\":2664},{\"FreeType\":8},{\"FontEngine\":736},{\"Physics\":2090},{\"Physics2D\":16},{\"Serialization\":592},{\"Input\":14984},{\"JobScheduler\":33024},{\"TextLib\":216},{\"Mono\":32},{\"ScriptingNativeRuntime\":155060},{\"BaseObject\":1620336},{\"Resource\":1336},{\"Renderer\":3000},{\"Transform\":4685},{\"File\":1016},{\"WebCam\":616},{\"Culling\":32},{\"Terrain\":11394},{\"Wind\":24},{\"STL\":40},{\"String\":24465},{\"DynamicArray\":97864},{\"HashMap\":74702},{\"Utility\":2661638},{\"Curl\":3391},{\"PoolAlloc\":2056},{\"AI\":80},{\"TypeTree\":5341},{\"ScriptManager\":512},{\"RuntimeInitializeOnLoadManager\":64},{\"SpriteAtlas\":112},{\"GI\":7792},{\"Director\":8240},{\"CloudService\":9504},{\"WebRequest\":808},{\"VR\":47994},{\"SceneManager\":504},{\"Video\":208},{\"LazyScriptCache\":32},{\"Camera\":17},{\"Secure\":2113},{\"SerializationCache\":1576},{\"APIUpdating\":10320},{\"Subsystems\":336},{\"VirtualTexturing\":57888},{\"StaticSafetyDebugInfo\":278528},{\"Analytics\":384},{\"Hierarchy\":608},{\"CoreStats\":13032},{\"Identifiers\":12960},{\"Gui\":96},{\"EditorUtility\":107878},{\"VersionControl\":4},{\"Undo\":947},{\"AssetDatabase\":2434697},{\"EditorGi\":328},{\"UnityConnect\":29232},{\"Upm\":1896},{\"AssetCompliance\":64},{\"DrivenProperties\":72},{\"LocalIPC\":211},{\"ProfilerEditor\":9746},{\"CoreBusinessMetrics\":2867},{\"Licensing\":1232},{\"AssetReference\":32},{\"IPCStream\":32}]}"
+      ],
+      "duration_s": 62.8
+    }
+  ],
+  "metrics": {
+    "assets": 3,
+    "cs_files": 1,
+    "loc": 14,
+    "todos": 0,
+    "repo_bytes": 116638,
+    "import_s": 108,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "smoke_errors": 1,
+    "smoke_warnings": 0,
+    "errors": 1,
+    "warnings": 0
+  },
+  "issues": [
+    {
+      "id": "c89ae190ea59",
+      "source": "smoke",
+      "severity": "error",
+      "message": "ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.",
+      "stack": "",
+      "context": "",
+      "count": 1
+    }
+  ],
+  "screenshots": [],
+  "files": [
+    "smoke_log_tail.txt"
+  ],
+  "notes": [
+    "Unity 6000.0.54f1 이 없어 6000.3.13f1 로 실행했습니다(작업 폴더 사본만 업그레이드됨)."
+  ],
+  "check_counts": {
+    "pass": 5,
+    "warn": 0,
+    "fail": 1,
+    "skip": 1,
+    "error": 0
+  }
+}

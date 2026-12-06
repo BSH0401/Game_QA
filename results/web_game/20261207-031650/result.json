@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "20261207-031650",
+  "game": "web_game",
+  "game_name": "프로게이머 키우기",
+  "engine": {
+    "type": "web",
+    "version": ""
+  },
+  "started": "2026-12-07T03:54:06+09:00",
+  "finished": "2026-12-07T03:54:07+09:00",
+  "duration_s": 3,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "a1016302a632bfc2cd17b948bd4502f7ff87938a",
+    "short": "a101630",
+    "message": "사이트맵 수정일 갱신 (2026-12-03)",
+    "date": "2026-12-03T17:21:48+09:00",
+    "author": "BSH0401",
+    "branch": "main",
+    "dirty": false
+  },
+  "status": "pass",
+  "checks": [
+    {
+      "id": "static.web",
+      "name": "HTML / 로컬 파일 참조",
+      "category": "static",
+      "status": "pass",
+      "summary": "index.html 269.7KB · <script> 2개 · 깨진 참조 0개",
+      "details": [],
+      "duration_s": 0.2
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 477.0KB",
+      "details": [],
+      "duration_s": 0.1
+    },
+    {
+      "id": "web.play",
+      "name": "브라우저 실행 + 무작위 플레이",
+      "category": "smoke",
+      "status": "skip",
+      "summary": "Playwright 가 없습니다: pip install playwright && python -m playwright install chromium",
+      "details": [],
+      "duration_s": 0.0
+    }
+  ],
+  "metrics": {
+    "html_bytes": 276122,
+    "inline_js_bytes": 193805,
+    "repo_bytes": 488473,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": [],
+  "screenshots": [],
+  "files": [],
+  "notes": [],
+  "check_counts": {
+    "pass": 2,
+    "warn": 0,
+    "fail": 0,
+    "skip": 1,
+    "error": 0
+  }
+}
