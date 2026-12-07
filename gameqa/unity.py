@@ -238,8 +238,7 @@ def run_unity(rep: RunReport, repo_path: Path, game: dict, cfg: dict, opts) -> N
     if not exact:
         rep.note(f"Unity {version} 이 없어 {used} 로 실행했습니다(작업 폴더 사본만 업그레이드됨).")
     rep.data["engine"]["editor_used"] = used
-    # 결과물은 프로젝트 Temp/ 밖에 둔다: Unity 가 종료하면서 Temp/ 를 지워 smoke.json·log.jsonl 이 사라진다.
-    tmp = cfg["workspace"] / "_qa_out" / game["id"]
+    tmp = qa_out_dir(cfg, game)
     shutil.rmtree(tmp, ignore_errors=True)
     tmp.mkdir(parents=True, exist_ok=True)
     step_timeout = game["step_timeout_min"] * 60
@@ -261,6 +260,12 @@ def run_unity(rep: RunReport, repo_path: Path, game: dict, cfg: dict, opts) -> N
                 _step_build(rep, exe, proj, tmp, game)
     finally:
         remove_injected(proj)
+
+
+def qa_out_dir(cfg: dict, game: dict) -> Path:
+    """Unity 실행 결과물 폴더. 프로젝트 Temp/ 밖이어야 한다:
+    Unity 가 종료하면서 Temp/ 를 지워 smoke.json·log.jsonl 이 사라진다."""
+    return Path(cfg["workspace"]) / "_qa_out" / game["id"]
 
 
 _STEP_NAMES = {"compile": "스크립트 컴파일", "tests": "자동 테스트 (Unity Test Framework)",
@@ -406,13 +411,31 @@ def _step_smoke(rep, exe, proj, tmp, game, opts):
         for m in re.finditer(r"^(\w*Exception: .+)$", text, re.M):
             errs += 1
             rep.issue("smoke", "error", m.group(1))
-    for f in sorted(tmp.glob("scene*_*.png")):
+    for f in sorted([*tmp.glob("scene*_*.jpg"), *tmp.glob("scene*_*.png")]):
         rep.add_file(f, "shots/" + f.name, kind="screenshot")
     _collect_game_out(rep, game_out, game)
-    rep.add_text("smoke_log_tail.txt", tail_lines(text, 500))
     rep.add_file(tmp / "log.jsonl", "smoke_events.jsonl")
+    _judge_smoke(rep, c, smoke, errs, warns, text, code, secs, seconds)
 
-    details, entered, fps = [], 0, []
+
+def _scene_doubts(s: dict) -> list[str]:
+    """플레이는 됐지만 검사가 제대로 됐는지 의심스러운 점 (통과로 넘기면 안 되는 것)."""
+    doubts = []
+    if s.get("frames", 0) <= 1:
+        doubts.append("프레임이 진행되지 않음(0프레임) — 실제로 플레이되지 않았습니다")
+    if s.get("cameras") == 0:
+        doubts.append("렌더링하는 카메라가 없음 — 화면에 아무것도 안 나옵니다")
+    shots = len(s.get("screenshots") or [])
+    if shots and s.get("blankShots", 0) >= shots:
+        doubts.append(f"스크린샷 {shots}장이 모두 한 가지 색(검은 화면 등)")
+    return doubts
+
+
+def _judge_smoke(rep, c, smoke, errs, warns, text, code, secs, seconds):
+    ok = smoke is not None and not smoke.get("compileFailed") and not errs
+    rep.add_text("smoke_log_tail.txt", tail_lines(text, 200 if ok else 500))
+
+    details, entered, fps, doubts = [], 0, [], []
     for s in (smoke or {}).get("scenes", []):
         label = Path(s["scene"]).stem if s["scene"] else "(빈 씬)"
         if s.get("entered"):
@@ -423,6 +446,8 @@ def _step_smoke(rep, exe, proj, tmp, game, opts):
                            + (f" · {s['note']}" if s.get("note") else ""))
             rep.metric("memory_bytes", max(rep.data["metrics"].get("memory_bytes", 0), s["memoryBytes"]))
             rep.metric("worst_frame_ms", round(max(rep.data["metrics"].get("worst_frame_ms", 0), s["worstFrameMs"])))
+            for d in _scene_doubts(s):
+                doubts.append(f"{label}: {d}")
         else:
             details.append(f"{label}: 실행 못 함 — {s.get('note', '')}")
     if fps:
@@ -438,6 +463,8 @@ def _step_smoke(rep, exe, proj, tmp, game, opts):
         c.set("fail", "어떤 씬도 플레이 모드에 들어가지 못함", details, secs)
     elif errs:
         c.set("fail", f"플레이 중 오류·예외 {errs}건 (씬 {entered}개)", details, secs)
+    elif doubts:
+        c.set("warn", f"씬 {entered}개 플레이 — 제대로 검사됐는지 의심스러움 {len(doubts)}건", doubts + details, secs)
     elif any(s.get("note") for s in smoke.get("scenes", [])):
         c.set("warn", f"씬 {entered}개 플레이 — 확인 필요한 메모 있음", details, secs)
     else:

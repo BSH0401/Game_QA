@@ -13,6 +13,8 @@ SCHEMA = 1
 RUNNER_VERSION = "1.0.0"
 STATUS_ORDER = {"pass": 0, "skip": 0, "warn": 1, "fail": 2, "error": 3}
 MAX_ISSUES = 80
+SHOT_MAX_WIDTH = 1280
+SHOT_QUALITY = 80
 
 
 class Check:
@@ -93,7 +95,9 @@ class RunReport:
         name = name or src.name
         dst = self.dir / name
         dst.parent.mkdir(parents=True, exist_ok=True)
-        if src.resolve() != dst.resolve():
+        if kind == "screenshot":
+            dst = shrink_image(src, dst)
+        elif src.resolve() != dst.resolve():
             shutil.copyfile(src, dst)
         rel = dst.relative_to(self.dir).as_posix()
         (self.data["screenshots"] if kind == "screenshot" else self.data["files"]).append(rel)
@@ -127,6 +131,30 @@ class RunReport:
         d["metrics"].setdefault("warnings", sum(i["count"] for i in d["issues"] if i["severity"] == "warning"))
         write_json(self.dir / "result.json", d)
         return d
+
+
+def shrink_image(src: Path, dst: Path) -> Path:
+    """스크린샷을 JPG(가로 최대 1280)로 줄여 저장. PNG 는 장당 1MB 가 넘어 저장소가 금방 커진다.
+    Pillow 가 없으면(GitHub Actions 등) 그대로 복사한다. 실제로 저장한 경로를 돌려준다."""
+    src, dst = Path(src), Path(dst)
+    if src.suffix.lower() in (".png", ".bmp"):
+        try:
+            from PIL import Image
+        except ImportError:
+            Image = None
+        if Image is not None:
+            out = dst.with_suffix(".jpg")
+            with Image.open(src) as im:
+                im = im.convert("RGB")
+                if im.width > SHOT_MAX_WIDTH:
+                    im = im.resize((SHOT_MAX_WIDTH, round(im.height * SHOT_MAX_WIDTH / im.width)))
+                im.save(out, "JPEG", quality=SHOT_QUALITY, optimize=True)
+            if src.resolve() == dst.resolve() and out != src:
+                src.unlink()
+            return out
+    if src.resolve() != dst.resolve():
+        shutil.copyfile(src, dst)
+    return dst
 
 
 def host_label() -> str:
@@ -175,12 +203,55 @@ def last_commit_tested(game_id: str) -> str | None:
     return (best or {}).get("commit", {}).get("sha")
 
 
-def prune(game_id: str, keep: int) -> int:
-    """오래된 실행 기록 정리 (게임별 최근 keep개만 남김)."""
+def prune(game_id: str, keep: int, keep_shots: int | None = None) -> int:
+    """오래된 실행 기록 정리: 게임별 최근 keep개만 남기고,
+    그중 최근 keep_shots개 밖의 실행은 스크린샷만 지운다(기록·그래프는 유지)."""
     dirs = sorted([p for p in (RESULTS / game_id).glob("*") if (p / "result.json").exists()], reverse=True)
     removed = 0
     for p in dirs[keep:]:
         shutil.rmtree(p, ignore_errors=True)
         removed += 1
+    if keep_shots is not None:
+        for p in dirs[keep_shots:keep]:
+            drop_screenshots(p)
     return removed
+
+
+def compact_run(run_dir: Path) -> int:
+    """이미 저장된 실행의 PNG 스크린샷을 JPG 로 바꾸고 result.json 경로도 고친다. 줄인 바이트 수를 돌려준다."""
+    res = run_dir / "result.json"
+    d = read_json(res)
+    if not d or not d.get("screenshots"):
+        return 0
+    saved, shots = 0, []
+    for rel in d["screenshots"]:
+        p = run_dir / rel
+        if p.suffix.lower() == ".png" and p.exists():
+            before = p.stat().st_size
+            out = shrink_image(p, p)
+            if out != p:
+                saved += before - out.stat().st_size
+                rel = out.relative_to(run_dir).as_posix()
+        shots.append(rel)
+    if shots != d["screenshots"]:
+        d["screenshots"] = shots
+        write_json(res, d)
+    return saved
+
+
+def drop_screenshots(run_dir: Path) -> bool:
+    """실행 하나의 스크린샷을 지우고 result.json 에서도 뺀다. 지운 게 있으면 True."""
+    res = run_dir / "result.json"
+    d = read_json(res)
+    if not d or not d.get("screenshots"):
+        return False
+    for rel in d["screenshots"]:
+        (run_dir / rel).unlink(missing_ok=True)
+    shots = run_dir / "shots"
+    if shots.is_dir() and not any(shots.iterdir()):
+        shots.rmdir()
+    d["notes"] = d.get("notes", []) + [f"오래된 실행이라 스크린샷 {len(d['screenshots'])}장을 정리했습니다."]
+    d["screenshots"] = []
+    write_json(res, d)
+    return True
 

@@ -105,8 +105,17 @@ Windows 작업 스케줄러에 등록: 매일 03:30 에 `run --changed-only --pu
   "unity_version": "6000.3.11f1", "project_path": "", "smoke_args": ["-autoplay"], "smoke_seconds": 60 }
 ```
 
-선택 항목: `branch`, `scenes`(플레이할 씬 직접 지정), `build`, `tests`, `ignore_patterns`(무시할 로그 정규식), `report_problem_regex`, `entry`/`web_root`/`allow_hosts`(웹), `monkey_actions`, `keep_runs`.
+선택 항목: `branch`, `scenes`(플레이할 씬 직접 지정), `build`, `tests`, `ignore_patterns`(무시할 로그 정규식), `report_problem_regex`, `entry`/`web_root`/`allow_hosts`(웹), `monkey_actions`, `keep_runs`, `keep_shots`(스크린샷까지 남길 최근 실행 수, 기본 10).
 PC 에만 적용할 설정(예: 무거운 게임 끄기, 로컬 폴더 직접 검사 `local_path`)은 `config.local.json`의 `games`에 적습니다.
+
+## QA 도구 자체 테스트
+
+```bash
+python -m unittest discover -s tests -t .
+```
+Unity 없이 가짜 로그로 판정 로직(라이선스 오진, 에디터 예외 무시, 0프레임·카메라 없음·검은 화면 경고, 스크린샷 저장·정리)을 확인합니다. GitHub Actions 에서도 push 할 때마다 돕니다.
+
+저장된 스크린샷은 JPG(가로 1280)로 줄여 저장하고, 게임별 최근 `keep_shots`(기본 10)회 밖의 실행은 스크린샷만 정리합니다. 예전 PNG 결과는 `python qa.py compact` 로 한 번에 줄일 수 있습니다.
 
 ## 기록 사이트
 

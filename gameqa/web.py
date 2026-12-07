@@ -151,8 +151,8 @@ def run_web_browser(rep: RunReport, repo_path: Path, game: dict, cfg: dict, opts
                         heap: (performance.memory && performance.memory.usedJSHeapSize) || 0, title: document.title};
             }""")
             metrics.update({"dom_content_loaded_ms": perf["dcl"], "dom_nodes": perf["dom"], "js_heap_bytes": perf["heap"]})
-            page.screenshot(path=str(shots_dir / "01_desktop.png"))
-            shots.append("01_desktop.png")
+            page.screenshot(path=str(shots_dir / "01_desktop.jpg"), type="jpeg", quality=80)
+            shots.append("01_desktop.jpg")
 
             # 2) 몽키 테스트
             n_actions = opts.actions or game.get("monkey_actions", 80)
@@ -214,8 +214,8 @@ def run_web_browser(rep: RunReport, repo_path: Path, game: dict, cfg: dict, opts
                 page.wait_for_timeout(rng.randint(120, 320))
                 actions_done += 1
                 if (i + 1) % max(1, n_actions // 3) == 0 and len(shots) < 4:
-                    name = f"{len(shots) + 1:02d}_monkey_{i + 1}.png"
-                    page.screenshot(path=str(shots_dir / name))
+                    name = f"{len(shots) + 1:02d}_monkey_{i + 1}.jpg"
+                    page.screenshot(path=str(shots_dir / name), type="jpeg", quality=80)
                     shots.append(name)
             metrics["unique_buttons"] = len(visited_texts)
 
@@ -225,8 +225,8 @@ def run_web_browser(rep: RunReport, repo_path: Path, game: dict, cfg: dict, opts
             page.wait_for_timeout(1500)
             ls = page.evaluate("() => { let n=0; for (let i=0;i<localStorage.length;i++){const k=localStorage.key(i); n+=k.length+(localStorage.getItem(k)||'').length;} return n; }")
             metrics["local_storage_bytes"] = ls
-            page.screenshot(path=str(shots_dir / "08_reload.png"))
-            shots.append("08_reload.png")
+            page.screenshot(path=str(shots_dir / "08_reload.jpg"), type="jpeg", quality=80)
+            shots.append("08_reload.jpg")
             ctx.close()
 
             # 4) 모바일 화면
@@ -241,8 +241,8 @@ def run_web_browser(rep: RunReport, repo_path: Path, game: dict, cfg: dict, opts
             mpage.evaluate("() => window.scrollTo(0, 0)")
             overflow = mpage.evaluate("() => document.documentElement.scrollWidth - window.innerWidth")
             metrics["mobile_overflow_px"] = overflow
-            mpage.screenshot(path=str(shots_dir / "09_mobile.png"))
-            shots.append("09_mobile.png")
+            mpage.screenshot(path=str(shots_dir / "09_mobile.jpg"), type="jpeg", quality=80)
+            shots.append("09_mobile.jpg")
             mctx.close()
             browser.close()
     except Exception as e:  # 브라우저 자체 실패

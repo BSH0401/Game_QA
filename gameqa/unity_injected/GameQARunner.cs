@@ -45,6 +45,8 @@ namespace GameQA
             public int errors;
             public int warnings;
             public string note = "";
+            public int cameras = -1;        // 스크린샷 때 찍힌 카메라 수 (최대값, -1 = 안 찍음)
+            public int blankShots;          // 거의 한 가지 색뿐인 스크린샷 수
             public List<string> screenshots = new List<string>();
         }
 
@@ -64,6 +66,8 @@ namespace GameQA
             public int sceneErrors;
             public int sceneWarnings;
             public float worstFrame;
+            public int cameras = -1;
+            public int blankShots;
             public List<SceneResult> results = new List<SceneResult>();
         }
 
@@ -137,6 +141,8 @@ namespace GameQA
             state.phase = "entering";
             state.phaseStart = EditorApplication.timeSinceStartup;
             state.shotsTaken = 0;
+            state.cameras = -1;
+            state.blankShots = 0;
             state.sceneErrors = state.sceneWarnings = 0;
             Save();
             WriteLog("QA", "Log", "씬 시작: " + SceneLabel(path), "");
@@ -224,6 +230,8 @@ namespace GameQA
                 errors = state.sceneErrors,
                 warnings = state.sceneWarnings,
                 note = note,
+                cameras = state.cameras,
+                blankShots = state.blankShots,
             };
             for (int i = 0; i < state.shotsTaken; i++) r.screenshots.Add(ShotName(i));
             state.results.Add(r);
@@ -257,7 +265,7 @@ namespace GameQA
         }
 
         // ───────────────────────── 스크린샷 ─────────────────────────
-        static string ShotName(int i) => $"scene{state.index + 1}_{i + 1}.png";
+        static string ShotName(int i) => $"scene{state.index + 1}_{i + 1}.jpg";
 
         static void TakeShot()
         {
@@ -303,7 +311,12 @@ namespace GameQA
                 tex.ReadPixels(new Rect(0, 0, w, h), 0, 0);
                 tex.Apply();
                 RenderTexture.active = prevActive;
-                File.WriteAllBytes(file, tex.EncodeToPNG());
+                bool blank = IsBlank(tex);
+                state.cameras = Mathf.Max(state.cameras, cams.Count);
+                if (blank) state.blankShots++;
+                Save();
+                // PNG(장당 1MB 넘음) 대신 JPG 로 저장해 저장소가 커지는 것을 막는다
+                File.WriteAllBytes(file, tex.EncodeToJPG(80));
                 UnityEngine.Object.DestroyImmediate(tex);
                 WriteLog("QA", "Log", "스크린샷 " + Path.GetFileName(file) + " (카메라 " + cams.Count + "대)", "");
             }
@@ -323,6 +336,23 @@ namespace GameQA
                 if (rt != null) RenderTexture.ReleaseTemporary(rt);
                 capturing = false;
             }
+        }
+
+        // 화면 전체가 거의 한 가지 색이면(검은 화면 등) true: 격자로 뽑은 픽셀 밝기의 표준편차로 판단
+        static bool IsBlank(Texture2D tex)
+        {
+            const int gx = 64, gy = 36;
+            double sum = 0, sq = 0;
+            int n = 0;
+            for (int y = 0; y < gy; y++)
+                for (int x = 0; x < gx; x++)
+                {
+                    var c = tex.GetPixel(x * tex.width / gx, y * tex.height / gy);
+                    double l = 0.299 * c.r + 0.587 * c.g + 0.114 * c.b;
+                    sum += l; sq += l * l; n++;
+                }
+            double mean = sum / n;
+            return Math.Sqrt(Math.Max(0, sq / n - mean * mean)) < 0.02;
         }
 
         static bool IsOverlayCamera(Camera c)

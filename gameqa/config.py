@@ -12,6 +12,7 @@ DEFAULTS = {
     "build": False,             # 플레이어 빌드까지 확인할지 (--build 로도 켤 수 있음)
     "tests": True,              # Unity Test Framework 테스트가 있으면 실행
     "keep_runs": 60,            # 게임별로 남길 실행 기록 수
+    "keep_shots": 10,           # 그중 스크린샷까지 남길 최근 실행 수 (저장소 용량 절약)
     "import_timeout_min": 90,   # 첫 임포트(Library 생성) 제한 시간
     "step_timeout_min": 20,     # 그 밖의 Unity 실행 한 번의 제한 시간
     "monkey_actions": 80,       # 웹게임 무작위 클릭 횟수

@@ -31,7 +31,7 @@ except Exception:
     pass
 
 from gameqa import config, report, repo
-from gameqa.util import IS_WINDOWS, ROOT, log, run, run_id
+from gameqa.util import IS_WINDOWS, ROOT, human_size, log, run, run_id
 
 STATUS_KO = {"pass": "통과", "warn": "경고", "fail": "실패", "error": "실행 오류", "skip": "건너뜀"}
 
@@ -85,7 +85,7 @@ def cmd_run(args) -> int:
         log(f"[{g['name']}] {STATUS_KO[d['status']]} — 오류 {d['metrics'].get('errors', 0)}건, "
             f"{d['duration_s']}초  → results/{g['id']}/{rid}/", level)
         summary.append((g, d))
-        removed = report.prune(g["id"], g["keep_runs"])
+        removed = report.prune(g["id"], g["keep_runs"], g["keep_shots"])
         if removed:
             log(f"오래된 기록 {removed}개 정리")
 
@@ -122,6 +122,19 @@ def cmd_publish(args) -> int:
 def cmd_index(args) -> int:
     idx = report.build_index(config.load()["games"])
     log(f"results/index.json 생성: 실행 기록 {len(idx['runs'])}개", "ok")
+    return 0
+
+
+def cmd_compact(args) -> int:
+    """저장된 결과 줄이기: PNG 스크린샷 → JPG, 오래된 실행의 스크린샷 정리."""
+    cfg = config.load()
+    saved = 0
+    for g in cfg["games"]:
+        for run_dir in sorted((report.RESULTS / g["id"]).glob("*")):
+            saved += report.compact_run(run_dir)
+        report.prune(g["id"], g["keep_runs"], g["keep_shots"])
+    report.build_index(cfg["games"])
+    log(f"스크린샷 정리 완료 — {human_size(saved)} 줄임", "ok")
     return 0
 
 
@@ -229,6 +242,7 @@ def main() -> int:
     sub.add_parser("publish", help="results/ 를 커밋·푸시")
     sub.add_parser("index", help="results/index.json 다시 만들기")
     sub.add_parser("list", help="게임 목록과 최근 결과")
+    sub.add_parser("compact", help="저장된 스크린샷을 JPG 로 줄이고 오래된 스크린샷 정리")
     s = sub.add_parser("serve", help="기록 사이트를 로컬에서 보기")
     s.add_argument("--port", type=int, default=8765)
     s.add_argument("--no-open", action="store_true")
@@ -239,7 +253,7 @@ def main() -> int:
     sc.add_argument("--hidden", action="store_true", help="콘솔 창 없이 실행")
     args = ap.parse_args()
     os.chdir(ROOT)
-    fn = {"run": cmd_run, "publish": cmd_publish, "index": cmd_index, "list": cmd_list,
+    fn = {"run": cmd_run, "publish": cmd_publish, "index": cmd_index, "list": cmd_list, "compact": cmd_compact,
           "serve": cmd_serve, "doctor": cmd_doctor, "schedule": cmd_schedule}.get(args.cmd)
     if fn is None:
         ap.print_help()

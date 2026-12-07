@@ -3,7 +3,7 @@ name: QA & 사이트 배포
 on:
   push:
     branches: [main]
-    paths: ["results/**", "site/**", "games.json", ".github/workflows/qa.yml"]
+    paths: ["results/**", "site/**", "games.json", ".github/workflows/qa.yml", "gameqa/**", "tests/**", "qa.py"]
   schedule:
     - cron: "17 18 * * *"   # 매일 03:17 (한국 시간)
   workflow_dispatch:
@@ -18,6 +18,16 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  unit-tests:
+    # QA 도구 자체 테스트 (Unity 없이 가짜 로그로 판정 로직 확인)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - run: python -m unittest discover -s tests -t . -v
+
   web-qa:
     # 웹게임은 브라우저만 있으면 되므로 GitHub 에서 매일 자동 검사 (새 커밋이 있을 때만)
     if: github.event_name != 'push'
