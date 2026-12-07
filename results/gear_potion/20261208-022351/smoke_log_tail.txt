@@ -1,0 +1,200 @@
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 32.251ms
+	ApplyChangesToAssetFolders: 0.839ms
+	Scan: 342.808ms
+	OnSourceAssetsModified: 0.002ms
+	CategorizeAssetsWithTransientArtifact: 51.964ms
+	ProcessAssetsWithTransientArtifactChanges: 82.609ms
+	CategorizeAssets: 54.455ms
+	ImportOutOfDateAssets: 3213.207ms (2253.707ms without children)
+		CompileScripts: 957.145ms
+		ReloadNativeAssets: 0.023ms
+		UnloadImportedAssets: 0.920ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.703ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.708ms
+	PostProcessAllAssets: 30.820ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.003ms
+	UnloadStreamsBegin: 2.648ms
+	PersistCurrentRevisions: 0.300ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 2.646ms
+	Untracked: 2160.706ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Scanning for USB devices : 2.940ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Gear & Potion
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6969 unused Assets / (4.7 MB). Loaded Objects now: 7797.
+Memory consumption went from 206.0 MB to 201.3 MB.
+Total: 10.170500 ms (FindLiveObjects: 0.519500 ms CreateObjectMapping: 0.354100 ms MarkObjects: 6.727900 ms  DeleteObjects: 2.567600 ms)
+
+Opening scene 'Assets/_Project/Scenes/Atelier.unity'
+Unloading 48 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Atelier.unity'
+	Deserialize:            22.844 ms
+	Integration:            229.736 ms
+	Integration of assets:  0.102 ms
+	Thread Wait Time:       0.013 ms
+	Total Operation Time:   252.696 ms
+Unloading 2 unused Assets / (1.0 KB). Loaded Objects now: 7855.
+Memory consumption went from 192.6 MB to 192.6 MB.
+Total: 6.665800 ms (FindLiveObjects: 0.459500 ms CreateObjectMapping: 0.196400 ms MarkObjects: 5.976900 ms  DeleteObjects: 0.031000 ms)
+
+[Project] Loading completed in 9.687 seconds
+	Project init time: 				8.732 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.485 seconds
+		Asset Database init time: 		0.512 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			0.858 seconds
+		Unity extensions init time: 	0.040 seconds
+		Asset Database refresh time: 	5.973 seconds
+	Scene opening time: 			0.588 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796664254058,"processId":26228,"projectLoad":9.6865015,"projectInit":8.7315384,"templateInit":0.0,"packageManagerInit":0.4850923,"assetDatabaseInit":0.5121549,"globalIlluminationInit":0.0031873,"assembliesLoad":0.8578089,"unityExtensionsInit":0.0402014,"assetDatabaseRefresh":5.9727801,"sceneOpening":0.5876265}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796664254058,"processId":26228,"editorVersion":"6000.3.11f1 (3000ef702840)","branch":"6000.3/staging","buildType":"Release","platform":"Windows"}
+SpriteAtlasPacking completed in 0.004808 sec
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.907 seconds
+Refreshing native plugins compatible for Editor in 2.02 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.066 seconds
+Domain Reload Profiling: 1971ms
+	BeginReloadAssembly (511ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (43ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (281ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (304ms)
+		LoadAssemblies (211ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (235ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (213ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1067ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (766ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (178ms)
+			ProcessInitializeOnLoadAttributes (410ms)
+			ProcessInitializeOnLoadMethodAttributes (137ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
+Asset Pipeline Refresh (id=a754ae3721fa3f142aeb9144fcd98c2f): Total: 2.146 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1183 ms
+		Asset DB Callback time: managed=30 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=929 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1489, non-scripts=3148
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 3.110ms
+	ApplyChangesToAssetFolders: 0.410ms
+	Scan: 0.001ms
+	OnSourceAssetsModified: 0.003ms
+	CategorizeAssetsWithTransientArtifact: 0.004ms
+	ProcessAssetsWithTransientArtifactChanges: 4.905ms
+	CategorizeAssets: 59.783ms
+	ImportOutOfDateAssets: 1079.216ms (1073.800ms without children)
+		CompileScripts: 1.634ms
+		CollectScriptTypesHashes: 1.423ms
+		ReloadNativeAssets: 1.160ms
+		UnloadImportedAssets: 0.074ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.658ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.466ms
+	PostProcessAllAssets: 30.994ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.386ms
+	UnloadStreamsBegin: 0.071ms
+	PersistCurrentRevisions: 0.296ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 5.476ms
+	Untracked: 967.038ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.682 ms
+	Integration:            650.943 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       30.313 ms
+	Total Operation Time:   681.940 ms
+Asset Pipeline Refresh (id=a59187f07c96ebf4f9648e8344f0acb1): Total: 0.044 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Start Indexing on Editor startup
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at UnityEditor.Search.SearchDatabase+<EnumerateAll>d__80.MoveNext () [0x00106] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at System.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) [0x00045] in <80564d689e48448fa2a7101993ee7201>:0 
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <80564d689e48448fa2a7101993ee7201>:0 
+  at UnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () [0x00006] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at UnityEditor.Search.SearchInit.IndexationOnStartup () [0x0000c] in <014ebb3dbb3d4ee3a86600dd6e33065e>:0 
+  at UnityEditor.EditorApplication.Internal_CallDelayFunctions () [0x0002c] in <2e4eaf245b924ed1b8c17467295ae042>:0 
+
+Created GICache directory at ~/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.021s, timestamps: [12.693 - 12.713]
+TrimDiskCacheJob: Current cache size 0mb
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.724 ms
+	Integration:            196.692 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.027 ms
+	Total Operation Time:   197.445 ms
+Unloading 11 unused Assets / (74.1 KB). Loaded Objects now: 8588.
+Memory consumption went from 309.3 MB to 309.3 MB.
+Total: 11.650900 ms (FindLiveObjects: 0.553900 ms CreateObjectMapping: 0.173500 ms MarkObjects: 10.872800 ms  DeleteObjects: 0.049000 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-bsh00-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-bsh00 channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Shut down.
+Cleanup mono
+abort_threads: Failed aborting id: 0000000000001664, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002CE8, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000024B8, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000001664, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002CE8, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000024B8, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3624
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796664318767,"processId":26228,"allocatedMemory":58785996,"memoryLabels":[{"Default":29313},{"Permanent":15236},{"NewDelete":68587},{"Thread":4230384},{"Manager":823069},{"VertexData":680},{"Geometry":816},{"Texture":296},{"Shader":80533},{"Material":24},{"GfxDevice":55761},{"Animation":392},{"Audio":2664},{"FreeType":8},{"FontEngine":43097784},{"Physics":2090},{"Physics2D":16},{"Serialization":656},{"Input":14984},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"MonoCode":64},{"ScriptingNativeRuntime":155060},{"BaseObject":1629024},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":3937},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":14262},{"DynamicArray":115717},{"HashMap":79129},{"Utility":2661638},{"Curl":3391},{"PoolAlloc":2248},{"AI":80},{"TypeTree":5341},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":6912},{"WebRequest":4790},{"VR":47994},{"SceneManager":504},{"Video":208},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":384},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":141},{"EditorUtility":137276},{"VersionControl":4},{"Undo":947},{"AssetDatabase":4999515},{"EditorGi":328},{"UnityConnect":29232},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2867},{"Licensing":1232},{"AssetReference":32},{"IPCStream":32}]}
