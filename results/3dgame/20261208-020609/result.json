@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "id": "20261208-020609",
+  "game": "3dgame",
+  "game_name": "3DGame",
+  "engine": {
+    "type": "unity",
+    "version": "6000.3.13f1",
+    "editor_used": "6000.3.13f1"
+  },
+  "started": "2026-12-08T02:06:09+09:00",
+  "finished": "2026-12-08T02:07:48+09:00",
+  "duration_s": 99,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "daf1ade3230c01535fccdac04b9b24d5142b603b",
+    "short": "daf1ade",
+    "message": "헬로 월드 추가",
+    "date": "2025-09-16T10:21:16+09:00",
+    "author": "BSH0401",
+    "branch": "master",
+    "dirty": true
+  },
+  "status": "warn",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "pass",
+      "summary": "빌드 씬 0개, 이상 없음",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "pass",
+      "summary": "에셋 3개 · .meta 없음 0 · 짝 없는 .meta 0 · GUID 중복 0",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "pass",
+      "summary": "스크립트 1개 · 14줄 · TODO 0 · 빈 catch 0 · 구식 API 0",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 115.6KB",
+      "details": [],
+      "duration_s": 0.1
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "pass",
+      "summary": "오류 0 · 경고 0개 · 39초",
+      "details": [],
+      "duration_s": 38.9
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "skip",
+      "summary": "테스트 어셈블리가 없습니다 (Tests 폴더 + .asmdef 를 만들면 자동으로 실행됩니다)",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "warn",
+      "summary": "씬 1개 플레이 — 제대로 검사됐는지 의심스러움 2건",
+      "details": [
+        "(빈 씬): 렌더링하는 카메라가 없음 — 화면에 아무것도 안 나옵니다",
+        "(빈 씬): 스크린샷 3장이 모두 한 가지 색(검은 화면 등)",
+        "(빈 씬): 45초 · 17824프레임 · 평균 396fps · 최악 44ms · 메모리 242.6MB · 오류 0 · 경고 0"
+      ],
+      "duration_s": 59.2
+    }
+  ],
+  "metrics": {
+    "assets": 3,
+    "cs_files": 1,
+    "loc": 14,
+    "todos": 0,
+    "repo_bytes": 118386,
+    "compile_s": 39,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "memory_bytes": 254391438,
+    "worst_frame_ms": 44,
+    "fps_avg": 396.1,
+    "smoke_errors": 0,
+    "smoke_warnings": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": [],
+  "screenshots": [
+    "shots/scene1_1.jpg",
+    "shots/scene1_2.jpg",
+    "shots/scene1_3.jpg"
+  ],
+  "files": [
+    "smoke_events.jsonl",
+    "smoke_log_tail.txt"
+  ],
+  "notes": [],
+  "check_counts": {
+    "pass": 5,
+    "warn": 1,
+    "fail": 0,
+    "skip": 1,
+    "error": 0
+  }
+}

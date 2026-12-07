@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "id": "20261208-020609",
+  "game": "gear_potion",
+  "game_name": "기어 앤 포션",
+  "engine": {
+    "type": "unity",
+    "version": "6000.3.11f1",
+    "editor_used": "6000.3.11f1"
+  },
+  "started": "2026-12-08T02:07:48+09:00",
+  "finished": "2026-12-08T02:09:42+09:00",
+  "duration_s": 115,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "5a3c4db19464cd5df23d51d299126dd5e1218959",
+    "short": "5a3c4db",
+    "message": "v0.9.0: 에테르 텔레포트 패드와 VIP 흥정 미니게임 추가",
+    "date": "2026-10-15T17:38:26+09:00",
+    "author": "BSH0401",
+    "branch": "main",
+    "dirty": false
+  },
+  "status": "pass",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "pass",
+      "summary": "빌드 씬 1개, 이상 없음",
+      "details": [
+        "빌드 씬: Assets/_Project/Scenes/Atelier.unity"
+      ],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "pass",
+      "summary": "에셋 96개 · .meta 없음 0 · 짝 없는 .meta 0 · GUID 중복 0",
+      "details": [],
+      "duration_s": 0.5
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "pass",
+      "summary": "스크립트 42개 · 5,593줄 · TODO 0 · 빈 catch 0 · 구식 API 0",
+      "details": [],
+      "duration_s": 0.4
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 4.3MB",
+      "details": [],
+      "duration_s": 0.1
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "pass",
+      "summary": "오류 0 · 경고 0개 · 37초",
+      "details": [],
+      "duration_s": 37.5
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "skip",
+      "summary": "테스트 어셈블리가 없습니다 (Tests 폴더 + .asmdef 를 만들면 자동으로 실행됩니다)",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "pass",
+      "summary": "씬 1개 × 60초 플레이 · 오류 0 · 경고 0",
+      "details": [
+        "Atelier: 60초 · 8327프레임 · 평균 139fps · 최악 56ms · 메모리 316.5MB · 오류 0 · 경고 0"
+      ],
+      "duration_s": 75.8
+    }
+  ],
+  "metrics": {
+    "assets": 96,
+    "cs_files": 42,
+    "loc": 5593,
+    "todos": 0,
+    "repo_bytes": 4520963,
+    "compile_s": 37,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "memory_bytes": 331850732,
+    "worst_frame_ms": 56,
+    "fps_avg": 138.8,
+    "smoke_errors": 0,
+    "smoke_warnings": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": [],
+  "screenshots": [
+    "shots/scene1_1.jpg",
+    "shots/scene1_2.jpg",
+    "shots/scene1_3.jpg"
+  ],
+  "files": [
+    "smoke_events.jsonl",
+    "smoke_log_tail.txt"
+  ],
+  "notes": [],
+  "check_counts": {
+    "pass": 6,
+    "warn": 0,
+    "fail": 0,
+    "skip": 1,
+    "error": 0
+  }
+}
