@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import http.server
 import os
+import re
 import shutil
 import sys
 import time
@@ -30,7 +31,7 @@ try:
 except Exception:
     pass
 
-from gameqa import config, report, repo
+from gameqa import config, perf, report, repo
 from gameqa.util import IS_WINDOWS, ROOT, human_size, log, run, run_id
 
 STATUS_KO = {"pass": "통과", "warn": "경고", "fail": "실패", "error": "실행 오류", "skip": "건너뜀"}
@@ -68,6 +69,7 @@ def cmd_run(args) -> int:
                     web.run_web_browser(rep, path, g, cfg, args)
             else:
                 raise RuntimeError(f"알 수 없는 type: {g['type']}")
+            perf.run_perf_check(rep)
             rep.data["duration_s"] = round(time.time() - t0)
             d = rep.finish()
         except KeyboardInterrupt:
@@ -123,6 +125,40 @@ def cmd_index(args) -> int:
     idx = report.build_index(config.load()["games"])
     log(f"results/index.json 생성: 실행 기록 {len(idx['runs'])}개", "ok")
     return 0
+
+
+def cmd_notify(args) -> int:
+    """게임별 최신 결과가 실패면 GitHub 이슈 열기·댓글, 다시 통과하면 닫기."""
+    from gameqa import notify
+    cfg = config.load()
+    index = report.build_index(cfg["games"])
+    repo_name = args.repo or os.environ.get("GITHUB_REPOSITORY") or _origin_repo()
+    if not repo_name:
+        log("저장소를 알 수 없습니다 (--repo OWNER/NAME)", "fail")
+        return 1
+    tok = notify.token()
+    if not tok and not args.dry_run:
+        log("GITHUB_TOKEN(또는 GH_TOKEN) 이 없어 이슈를 만들 수 없습니다. --dry-run 으로 할 일만 볼 수 있습니다.", "fail")
+        return 1
+    reader = notify.GitHub(repo_name, tok or "")
+    open_issues = reader.open_issues() if tok else []
+
+    def load_result(game, rid):
+        return report.read_json(report.RESULTS / game / rid / "result.json")
+
+    actions = notify.plan(index, open_issues)
+    done = notify.execute(actions, repo_name, None if args.dry_run else reader, load_result)
+    for line in done:
+        log(("(dry run) " if args.dry_run else "") + line)
+    if not done:
+        log("알릴 것 없음 — 새로 실패했거나 해결된 게임이 없습니다.", "ok")
+    return 0
+
+
+def _origin_repo() -> str | None:
+    code, out, _ = run(["git", "remote", "get-url", "origin"], cwd=ROOT)
+    m = re.search(r"github\.com[:/]([^/]+/[^/.]+)", out or "")
+    return m.group(1) if m else None
 
 
 def cmd_compact(args) -> int:
@@ -242,6 +278,9 @@ def main() -> int:
     sub.add_parser("publish", help="results/ 를 커밋·푸시")
     sub.add_parser("index", help="results/index.json 다시 만들기")
     sub.add_parser("list", help="게임 목록과 최근 결과")
+    n = sub.add_parser("notify", help="실패한 게임은 GitHub 이슈로 알리고, 해결되면 닫기")
+    n.add_argument("--repo", help="OWNER/NAME (기본: GITHUB_REPOSITORY 또는 origin)")
+    n.add_argument("--dry-run", action="store_true", help="이슈를 만들지 않고 할 일만 출력")
     sub.add_parser("compact", help="저장된 스크린샷을 JPG 로 줄이고 오래된 스크린샷 정리")
     s = sub.add_parser("serve", help="기록 사이트를 로컬에서 보기")
     s.add_argument("--port", type=int, default=8765)
@@ -253,7 +292,7 @@ def main() -> int:
     sc.add_argument("--hidden", action="store_true", help="콘솔 창 없이 실행")
     args = ap.parse_args()
     os.chdir(ROOT)
-    fn = {"run": cmd_run, "publish": cmd_publish, "index": cmd_index, "list": cmd_list, "compact": cmd_compact,
+    fn = {"run": cmd_run, "publish": cmd_publish, "index": cmd_index, "list": cmd_list, "compact": cmd_compact, "notify": cmd_notify,
           "serve": cmd_serve, "doctor": cmd_doctor, "schedule": cmd_schedule}.get(args.cmd)
     if fn is None:
         ap.print_help()

@@ -108,6 +108,15 @@ Windows 작업 스케줄러에 등록: 매일 03:30 에 `run --changed-only --pu
 선택 항목: `branch`, `scenes`(플레이할 씬 직접 지정), `build`, `tests`, `ignore_patterns`(무시할 로그 정규식), `report_problem_regex`, `entry`/`web_root`/`allow_hosts`(웹), `monkey_actions`, `keep_runs`, `keep_shots`(스크린샷까지 남길 최근 실행 수, 기본 10).
 PC 에만 적용할 설정(예: 무거운 게임 끄기, 로컬 폴더 직접 검사 `local_path`)은 `config.local.json`의 `games`에 적습니다.
 
+## 성능 변화 · 실패 알림
+
+- **성능 변화**: 스모크 플레이 지표를 같은 PC·같은 Unity 버전의 직전 실행과 비교해, 평균 fps 가 30% 넘게 떨어지거나 메모리가 30%(100MB 이상) 넘게 늘거나 최악 프레임이 2배(200ms 이상) 넘게 길어지면 **경고**로 표시합니다. 배치 모드 수치라 절대값보다 변화량만 봅니다.
+- **실패 알림**: 사이트 배포 워크플로가 게임별 최신 결과를 보고, 실패·실행 오류면 GitHub 이슈 `[QA 실패] 게임 이름`(라벨 `qa-failure`)을 엽니다. 실패가 이어지면 새 실행마다 댓글을 달고, 다시 통과·경고가 되면 자동으로 닫습니다. 봇이 만든 이슈라 저장소 주인에게 GitHub 알림(메일·앱)이 갑니다. 내 PC 실행도 `--publish` 로 올리면 알림이 갑니다.
+  ```bash
+  python qa.py notify --dry-run
+  ```
+  지금 상태에서 무엇을 알릴지 미리 봅니다(`GH_TOKEN` 이 있으면 열린 이슈까지 확인).
+
 ## QA 도구 자체 테스트
 
 ```bash
