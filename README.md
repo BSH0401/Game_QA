@@ -8,7 +8,7 @@
 
 | 게임 | 종류 | 실행 위치 |
 |---|---|---|
-| 기어 앤 포션 · 심해탐사냥 · 물고기 인크리멘탈 · 코어 오버클럭 · Racing · 달빛 우체국 · RE:CRAFT · 3DGame | Unity | **내 PC** (Unity 필요) |
+| 기어 앤 포션 · 심해탐사냥 · 물고기 인크리멘탈 · 코어 오버클럭 · Racing · 달빛 우체국 · RE:CRAFT | Unity | **내 PC** (Unity 필요) |
 | 프로게이머 키우기 | 웹 | 내 PC 또는 **GitHub Actions 가 매일 자동** |
 
 게임 목록과 게임별 설정은 [`games.json`](games.json)에 있습니다.

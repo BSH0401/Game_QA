@@ -63,8 +63,11 @@ function renderHome() {
   const passing = tested.filter((x) => x.r.status === "pass" || x.r.status === "warn").length;
   const openErrors = tested.reduce((a, x) => a + (x.r.metrics?.errors || 0), 0);
   const weekAgo = Date.now() - 7 * 864e5;
-  const week = INDEX.runs.filter((r) => new Date(r.started) >= weekAgo);
-  const lastRun = INDEX.runs[0];
+  // 꺼 둔 게임(games.json enabled:false)의 예전 기록은 요약에서 뺀다
+  const ids = new Set(games.map((g) => g.id));
+  const activeRuns = INDEX.runs.filter((r) => ids.has(r.game));
+  const week = activeRuns.filter((r) => new Date(r.started) >= weekAgo);
+  const lastRun = activeRuns[0];
 
   const q = ui.q.trim().toLowerCase();
   const shown = latest.filter(({ g, r }) =>

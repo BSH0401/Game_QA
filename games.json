@@ -53,7 +53,7 @@
       "smoke_args": ["-autoplay", "-nosave", "-timescale", "2"]
     },
     {
-      "id": "3dgame", "name": "3DGame", "repo": "BSH0401/3DGame", "type": "unity",
+      "id": "3dgame", "name": "3DGame", "repo": "BSH0401/3DGame", "type": "unity", "enabled": false,
       "unity_version": "6000.0.54f1", "project_path": "3DGameEn",
       "description": "Unity 6 3D 프로젝트"
     },
