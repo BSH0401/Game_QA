@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "20261209-195152",
+  "game": "vampire",
+  "game_name": "코어 오버클럭",
+  "engine": {
+    "type": "unity",
+    "version": "6000.3.11f1",
+    "editor_used": "6000.3.11f1"
+  },
+  "started": "2026-12-09T19:55:29+09:00",
+  "finished": "2026-12-09T19:57:15+09:00",
+  "duration_s": 108,
+  "host": "windows-pc",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "63e8f015a2090e583dddf59390a223d23cc1b314",
+    "short": "63e8f01",
+    "message": "짝 없는 Assets/Scenes.meta 제거 (빈 폴더의 메타)",
+    "date": "2026-12-09T19:51:36+09:00",
+    "author": "BSH0401",
+    "branch": "main",
+    "dirty": false
+  },
+  "status": "pass",
+  "checks": [
+    {
+      "id": "static.project",
+      "name": "프로젝트 구조",
+      "category": "static",
+      "status": "pass",
+      "summary": "빌드 씬 1개, 이상 없음",
+      "details": [
+        "빌드 씬: Assets/_Project/Scenes/Arena.unity"
+      ],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.meta",
+      "name": ".meta 파일 / GUID",
+      "category": "static",
+      "status": "pass",
+      "summary": "에셋 110개 · .meta 없음 0 · 짝 없는 .meta 0 · GUID 중복 0",
+      "details": [],
+      "duration_s": 0.7
+    },
+    {
+      "id": "static.code",
+      "name": "C# 코드 점검",
+      "category": "static",
+      "status": "pass",
+      "summary": "스크립트 50개 · 6,910줄 · TODO 0 · 빈 catch 0 · 구식 API 0",
+      "details": [],
+      "duration_s": 0.5
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 4.4MB",
+      "details": [],
+      "duration_s": 0.1
+    },
+    {
+      "id": "unity.compile",
+      "name": "스크립트 컴파일",
+      "category": "compile",
+      "status": "pass",
+      "summary": "오류 0 · 경고 0개 · 41초",
+      "details": [],
+      "duration_s": 41.0
+    },
+    {
+      "id": "unity.tests",
+      "name": "자동 테스트 (Unity Test Framework)",
+      "category": "tests",
+      "status": "skip",
+      "summary": "테스트 어셈블리가 없습니다 (Tests 폴더 + .asmdef 를 만들면 자동으로 실행됩니다)",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "unity.smoke",
+      "name": "스모크 플레이 (실제 실행)",
+      "category": "smoke",
+      "status": "pass",
+      "summary": "씬 1개 × 45초 플레이 · 오류 0 · 경고 0",
+      "details": [
+        "Arena: 45초 · 8070프레임 · 평균 179fps · 최악 60ms · 메모리 334.2MB · 오류 0 · 경고 0"
+      ],
+      "duration_s": 63.1
+    },
+    {
+      "id": "perf.compare",
+      "name": "성능 변화 (직전 실행 대비)",
+      "category": "smoke",
+      "status": "pass",
+      "summary": "직전 실행 대비 큰 변화 없음",
+      "details": [
+        "직전 실행 20261207-041819 · df58c8d"
+      ],
+      "duration_s": 0.0
+    }
+  ],
+  "metrics": {
+    "assets": 110,
+    "cs_files": 50,
+    "loc": 6910,
+    "todos": 0,
+    "repo_bytes": 4606460,
+    "compile_s": 41,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "memory_bytes": 350467687,
+    "worst_frame_ms": 60,
+    "fps_avg": 179.3,
+    "smoke_errors": 0,
+    "smoke_warnings": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": [],
+  "screenshots": [
+    "shots/scene1_1.jpg",
+    "shots/scene1_2.jpg",
+    "shots/scene1_3.jpg"
+  ],
+  "files": [
+    "smoke_events.jsonl",
+    "smoke_log_tail.txt"
+  ],
+  "notes": [],
+  "check_counts": {
+    "pass": 7,
+    "warn": 0,
+    "fail": 0,
+    "skip": 1,
+    "error": 0
+  }
+}
