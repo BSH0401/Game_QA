@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "id": "20261224-230300",
+  "game": "web_game",
+  "game_name": "프로게이머 키우기",
+  "engine": {
+    "type": "web",
+    "version": ""
+  },
+  "started": "2026-12-24T23:03:00+00:00",
+  "finished": "2026-12-24T23:05:18+00:00",
+  "duration_s": 138,
+  "host": "github-actions",
+  "runner_version": "1.0.0",
+  "commit": {
+    "sha": "35086b33377f8c3b20d2e42dadc38a4d68b48161",
+    "short": "35086b3",
+    "message": "'처음부터'를 누르면 이전 게임 화면이 남던 문제 수정 (빌드 31)",
+    "date": "2026-12-24T05:19:53Z",
+    "author": "Claude",
+    "branch": "main",
+    "dirty": false
+  },
+  "status": "pass",
+  "checks": [
+    {
+      "id": "static.web",
+      "name": "HTML / 로컬 파일 참조",
+      "category": "static",
+      "status": "pass",
+      "summary": "index.html 322.6KB · <script> 2개 · 깨진 참조 0개",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "static.size",
+      "name": "큰 파일 / 저장소 용량",
+      "category": "static",
+      "status": "pass",
+      "summary": "추적 파일 합계 526.4KB",
+      "details": [],
+      "duration_s": 0.0
+    },
+    {
+      "id": "web.play",
+      "name": "브라우저 실행 + 무작위 플레이",
+      "category": "smoke",
+      "status": "pass",
+      "summary": "오류 0건 · 동작 120회 · 로드 280ms",
+      "details": [
+        "동작 120회 (시드 53381 — 같은 시드로 다시 돌리면 같은 순서) · 서로 다른 버튼 48개",
+        "로드 280ms · DOM 189개 · JS 힙 9.5MB",
+        "localStorage 7.3KB",
+        "차단한 외부 요청(실제 서버에 쓰지 않도록): firestore.googleapis.com 4회"
+      ],
+      "duration_s": 137.5
+    }
+  ],
+  "metrics": {
+    "html_bytes": 330345,
+    "inline_js_bytes": 227787,
+    "repo_bytes": 539006,
+    "load_ms": 280,
+    "dom_content_loaded_ms": 42,
+    "dom_nodes": 189,
+    "js_heap_bytes": 10000000,
+    "unique_buttons": 48,
+    "local_storage_bytes": 7488,
+    "mobile_overflow_px": 0,
+    "monkey_actions": 120,
+    "monkey_seed": 53381,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": [],
+  "screenshots": [
+    "shots/01_desktop.jpg",
+    "shots/02_monkey_40.jpg",
+    "shots/03_monkey_80.jpg",
+    "shots/04_monkey_120.jpg",
+    "shots/08_reload.jpg",
+    "shots/09_mobile.jpg"
+  ],
+  "files": [],
+  "notes": [],
+  "check_counts": {
+    "pass": 3,
+    "warn": 0,
+    "fail": 0,
+    "skip": 0,
+    "error": 0
+  }
+}
